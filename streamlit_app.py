@@ -51,7 +51,7 @@ if page == "Dashboard":
     cols[0].metric("Enrolled students", len(multi))
     cols[0].caption("with at least one course this term")
     for col, (_, row) in zip(cols[1:], part.iterrows()):
-        col.metric(f"{row['service']} users", int(row["unique_students"]))
+        col.metric(f"{row['service'].replace('Success ', '')} users", int(row["unique_students"]))
         col.caption(f"{row['pct_of_enrolled_students']}% of enrolled students")
 
     left, right = st.columns(2)
