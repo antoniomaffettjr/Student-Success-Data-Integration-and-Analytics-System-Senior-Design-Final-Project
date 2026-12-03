@@ -1,0 +1,152 @@
+Appointment ID,Student ID,Student Name,Email,Start Time,Staff Member,Appointment Reason,Status
+EAB-50001,900456645,"Sanders, Maya",maya.sanders@students.example.edu,2026-04-16 13:00,Coach Rivers,Academic Planning,Completed
+EAB-50002,900456645,"Sanders, Maya",maya.sanders@students.example.edu,2026-02-21 10:30,Coach Hamilton,Financial Aid Referral,completed
+EAB-50003,900456645,"Sanders, Maya",maya.sanders@students.example.edu,2026-03-15 10:00,Coach Rivers,Registration Help,COMPLETED
+EAB-50004,900485882,"Coleman, Layla",layla.coleman@students.example.edu,2026-03-30 11:30,Coach Rivers,Study Skills,Completed
+EAB-50005,900572417,"Hayes, Maya",maya.hayes@students.example.edu,2026-02-08 14:00,Coach Daniels,Time Management,completed
+EAB-50006,900572417,"Hayes, Maya",maya.hayes@students.example.edu,2026-02-04 15:00,Coach Hamilton,Study Skills,No Show
+EAB-50007,900199439,"Tucker, Imani",imani.tucker@students.example.edu,2026-03-09 10:30,Coach Daniels,Financial Aid Referral,Completed
+EAB-50008,900758974,"Bryant, Nia",nia.bryant@students.example.edu,2026-03-23 13:30,Coach Hamilton,Time Management,no-show
+EAB-50009,900758974,"Bryant, Nia",nia.bryant@students.example.edu,2026-03-09 14:00,Coach Hamilton,Registration Help,COMPLETED
+EAB-50010,900758974,"Bryant, Nia",nia.bryant@students.example.edu,2026-02-22 14:00,Coach Hamilton,Registration Help,Completed
+EAB-50011,900215601,"Patterson, Caleb",caleb.patterson@students.example.edu,2026-02-13 10:00,Coach Rivers,Time Management,COMPLETED
+EAB-50012,900782001,"Gaines, Layla",layla.gaines@students.example.edu,2026-04-23 10:00,Coach Hamilton,Academic Planning,Completed
+EAB-50013,900844055,"Gaines, Isaiah",isaiah.gaines@students.example.edu,2026-02-17 14:30,Coach Rivers,Midterm Grade Concern,COMPLETED
+EAB-50014,900844055,"Gaines, Isaiah",isaiah.gaines@students.example.edu,2026-02-26 15:30,Coach Hamilton,Midterm Grade Concern,COMPLETED
+EAB-50015,900692897,"Hughes, Quincy",quincy.hughes@students.example.edu,2026-03-15 14:30,Coach Daniels,Registration Help,Completed
+EAB-50016,900692897,"Hughes, Quincy",quincy.hughes@students.example.edu,2026-03-29 14:00,Coach Hamilton,Registration Help,COMPLETED
+EAB-50017,900692897,"Hughes, Quincy",quincy.hughes@students.example.edu,2026-04-14 15:00,Coach Daniels,Financial Aid Referral,completed
+EAB-50018,900773027,"Jenkins, Gabrielle",gabrielle.jenkins@students.example.edu,2026-04-16 09:30,Coach Hamilton,Financial Aid Referral,Completed
+EAB-50019,900773027,"Jenkins, Gabrielle",gabrielle.jenkins@students.example.edu,2026-02-15 15:00,Coach Daniels,Time Management,Completed
+EAB-50020,,"Jenkins, Caleb",caleb.jenkins@students.example.edu,2026-03-30 14:30,Coach Daniels,Academic Planning,NO-SHOW
+EAB-50021,900351128,"Jenkins, Caleb",caleb.jenkins@students.example.edu,2026-03-24 11:30,Coach Rivers,Financial Aid Referral,NO-SHOW
+EAB-50022,900995803,"Porter, Cameron",cameron.porter@students.example.edu,2026-04-10 10:30,Coach Daniels,Registration Help,Completed
+EAB-50023,900390073,"Bryant, Destiny",destiny.bryant@students.example.edu,2026-02-12 10:30,Coach Daniels,Financial Aid Referral,COMPLETED
+EAB-50024,900813210,"Gaines, Miles",miles.gaines@students.example.edu,2026-02-22 10:30,Coach Daniels,Midterm Grade Concern,completed
+EAB-50025,900344129,"Bryant, Elijah",elijah.bryant@students.example.edu,2026-04-26 14:00,Coach Daniels,Study Skills,COMPLETED
+EAB-50026,900344129,"Bryant, Elijah",elijah.bryant@students.example.edu,2026-04-16 14:30,Coach Hamilton,Financial Aid Referral,NO-SHOW
+EAB-50027,900344129,"Bryant, Elijah",elijah.bryant@students.example.edu,2026-01-29 09:30,Coach Hamilton,Registration Help,Canceled
+EAB-50028,900176869,"Tucker, Sasha",sasha.tucker@students.example.edu,2026-03-26 09:30,Coach Rivers,Academic Planning,COMPLETED
+EAB-50029,900918533,"Dixon, Caleb",caleb.dixon@students.example.edu,2026-04-06 13:00,Coach Hamilton,Study Skills,completed
+EAB-50030,900245496,"Brooks, Caleb",caleb.brooks@students.example.edu,2026-02-21 14:00,Coach Hamilton,Study Skills,Completed
+EAB-50031,900245496,"Brooks, Caleb",caleb.brooks@students.example.edu,2026-04-21 11:30,Coach Hamilton,Registration Help,NO-SHOW
+EAB-50032,900245496,"Brooks, Caleb",caleb.brooks@students.example.edu,2026-05-02 10:30,Coach Hamilton,Time Management,completed
+EAB-50033,900245496,"Brooks, Caleb",caleb.brooks@students.example.edu,2026-03-29 15:00,Coach Daniels,Academic Planning,No Show
+EAB-50034,,"Sanders, Quincy",quincy.sanders@students.example.edu,2026-02-13 11:00,Coach Hamilton,Time Management,Completed
+EAB-50035,900488210,"Sanders, Quincy",quincy.sanders@students.example.edu,2026-04-07 13:30,Coach Daniels,Midterm Grade Concern,COMPLETED
+EAB-50036,900507315,"Hughes, Imani",imani.hughes@students.example.edu,2026-02-06 09:00,Coach Rivers,Academic Planning,completed
+EAB-50037,900507315,"Hughes, Imani",imani.hughes@students.example.edu,2026-01-19 14:00,Coach Daniels,Financial Aid Referral,Canceled
+EAB-50038,900132453,"Simmons, Maya",maya.simmons@students.example.edu,2026-04-03 13:00,Coach Hamilton,Registration Help,completed
+EAB-50039,900132453,"Simmons, Maya",maya.simmons@students.example.edu,2026-04-21 15:00,Coach Hamilton,Time Management,completed
+EAB-50040,900711478,"Tucker, Terrence",terrence.tucker@students.example.edu,2026-04-21 11:30,Coach Hamilton,Time Management,completed
+EAB-50041,900711478,"Tucker, Terrence",terrence.tucker@students.example.edu,2026-04-01 14:30,Coach Hamilton,Registration Help,Canceled
+EAB-50042,900295813,"Pierce, Maya",maya.pierce@students.example.edu,2026-03-12 15:00,Coach Hamilton,Midterm Grade Concern,Canceled
+EAB-50043,900154670,"Graham, Jordan",jordan.graham@students.example.edu,2026-02-14 15:30,Coach Hamilton,Midterm Grade Concern,COMPLETED
+EAB-50044,900292891,"Porter, Jada",jada.porter@students.example.edu,2026-02-07 15:30,Coach Daniels,Midterm Grade Concern,COMPLETED
+EAB-50045,900292891,"Porter, Jada",jada.porter@students.example.edu,2026-01-19 11:00,Coach Rivers,Academic Planning,completed
+EAB-50046,900851571,"Tucker, Zoe",zoe.tucker@students.example.edu,2026-02-06 09:00,Coach Daniels,Registration Help,completed
+EAB-50047,,"Harris, Tiana",tiana.harris@students.example.edu,2026-03-13 11:00,Coach Daniels,Financial Aid Referral,COMPLETED
+EAB-50048,900455995,"Dixon, Aaliyah",aaliyah.dixon@students.example.edu,2026-01-29 14:30,Coach Rivers,Time Management,Canceled
+EAB-50049,,"Hayes, Darius",darius.hayes@students.example.edu,2026-02-24 14:30,Coach Hamilton,Midterm Grade Concern,completed
+EAB-50050,900824987,"Hayes, Darius",darius.hayes@students.example.edu,2026-03-06 10:00,Coach Daniels,Time Management,No Show
+EAB-50051,900762802,"Sanders, Nia",nia.sanders@students.example.edu,2026-01-20 10:30,Coach Rivers,Time Management,Completed
+EAB-50052,900820550,"Patterson, Sasha",sasha.patterson@students.example.edu,2026-03-10 14:00,Coach Hamilton,Academic Planning,completed
+EAB-50053,900791129,"Harris, Xavier",xavier.harris@students.example.edu,2026-03-08 15:00,Coach Rivers,Academic Planning,no-show
+EAB-50054,900791129,"Harris, Xavier",xavier.harris@students.example.edu,2026-04-25 15:00,Coach Rivers,Financial Aid Referral,Completed
+EAB-50055,900791129,"Harris, Xavier",xavier.harris@students.example.edu,2026-04-17 09:30,Coach Hamilton,Registration Help,Completed
+EAB-50056,900791129,"Harris, Xavier",xavier.harris@students.example.edu,2026-04-30 14:00,Coach Daniels,Study Skills,COMPLETED
+EAB-50057,900236291,"Mitchell, Kiara",kiara.mitchell@students.example.edu,2026-02-05 13:00,Coach Rivers,Registration Help,Completed
+EAB-50058,900236291,"Mitchell, Kiara",kiara.mitchell@students.example.edu,2026-03-09 13:00,Coach Hamilton,Study Skills,no-show
+EAB-50059,900738323,"Bennett, Terrence",terrence.bennett@students.example.edu,2026-03-22 09:00,Coach Hamilton,Financial Aid Referral,No Show
+EAB-50060,900634300,"Reed, Maya",maya.reed@students.example.edu,2026-04-05 10:00,Coach Rivers,Financial Aid Referral,NO-SHOW
+EAB-50061,,"Tucker, Quincy",quincy.tucker@students.example.edu,2026-03-30 13:30,Coach Rivers,Time Management,COMPLETED
+EAB-50062,900913502,"Graham, Jada",jada.graham@students.example.edu,2026-05-01 09:30,Coach Hamilton,Academic Planning,COMPLETED
+EAB-50063,900913502,"Graham, Jada",jada.graham@students.example.edu,2026-02-12 11:30,Coach Hamilton,Time Management,completed
+EAB-50064,900913502,"Graham, Jada",jada.graham@students.example.edu,2026-03-04 10:30,Coach Daniels,Academic Planning,no-show
+EAB-50065,,"Graham, Jada",jada.graham@students.example.edu,2026-04-15 13:30,Coach Hamilton,Financial Aid Referral,Completed
+EAB-50066,900837040,"Dixon, Elijah",elijah.dixon@students.example.edu,2026-02-06 09:30,Coach Hamilton,Financial Aid Referral,COMPLETED
+EAB-50067,900837040,"Dixon, Elijah",elijah.dixon@students.example.edu,2026-05-03 15:00,Coach Rivers,Financial Aid Referral,Cancelled
+EAB-50068,900456645,"Sanders, Maya",maya.sanders@students.example.edu,2026-09-08 15:30,Coach Hamilton,Time Management,Completed
+EAB-50069,900322284,"Simmons, Destiny",destiny.simmons@students.example.edu,2026-10-16 10:30,Coach Daniels,Study Skills,no-show
+EAB-50070,,"Simmons, Destiny",destiny.simmons@students.example.edu,2026-12-07 10:30,Coach Daniels,Financial Aid Referral,Completed
+EAB-50071,900322284,"Simmons, Destiny",destiny.simmons@students.example.edu,2026-12-08 10:30,Coach Daniels,Midterm Grade Concern,no-show
+EAB-50072,900322284,"Simmons, Destiny",destiny.simmons@students.example.edu,2026-10-19 14:30,Coach Rivers,Time Management,Completed
+EAB-50073,900199439,"Tucker, Imani",imani.tucker@students.example.edu,2026-10-16 13:00,Coach Hamilton,Academic Planning,completed
+EAB-50074,900199439,"Tucker, Imani",imani.tucker@students.example.edu,2026-10-12 14:30,Coach Rivers,Study Skills,COMPLETED
+EAB-50075,900199439,"Tucker, Imani",imani.tucker@students.example.edu,2026-10-25 15:00,Coach Rivers,Midterm Grade Concern,Completed
+EAB-50076,900199439,"Tucker, Imani",imani.tucker@students.example.edu,2026-10-11 09:00,Coach Daniels,Academic Planning,COMPLETED
+EAB-50077,900215601,"Patterson, Caleb",caleb.patterson@students.example.edu,2026-11-02 13:30,Coach Daniels,Study Skills,Canceled
+EAB-50078,900782001,"Gaines, Layla",layla.gaines@students.example.edu,2026-10-10 15:00,Coach Rivers,Registration Help,Canceled
+EAB-50079,900782001,"Gaines, Layla",layla.gaines@students.example.edu,2026-10-04 11:00,Coach Hamilton,Study Skills,Cancelled
+EAB-50080,900426660,"Reed, Elijah",elijah.reed@students.example.edu,2026-09-09 14:00,Coach Rivers,Financial Aid Referral,COMPLETED
+EAB-50081,900692897,"Hughes, Quincy",quincy.hughes@students.example.edu,2026-11-02 10:30,Coach Daniels,Financial Aid Referral,Completed
+EAB-50082,900164719,"Harris, Jada",jada.harris@students.example.edu,2026-09-24 11:30,Coach Hamilton,Midterm Grade Concern,No Show
+EAB-50083,900164719,"Harris, Jada",jada.harris@students.example.edu,2026-11-28 15:00,Coach Hamilton,Time Management,Completed
+EAB-50084,900164719,"Harris, Jada",jada.harris@students.example.edu,2026-10-06 10:30,Coach Hamilton,Registration Help,No Show
+EAB-50085,900164719,"Harris, Jada",jada.harris@students.example.edu,2026-09-21 15:30,Coach Hamilton,Financial Aid Referral,Completed
+EAB-50086,900995803,"Porter, Cameron",cameron.porter@students.example.edu,2026-08-25 13:30,Coach Hamilton,Financial Aid Referral,COMPLETED
+EAB-50087,900995803,"Porter, Cameron",cameron.porter@students.example.edu,2026-11-25 10:00,Coach Rivers,Time Management,no-show
+EAB-50088,900390073,"Bryant, Destiny",destiny.bryant@students.example.edu,2026-09-06 10:30,Coach Rivers,Academic Planning,Completed
+EAB-50089,900390073,"Bryant, Destiny",destiny.bryant@students.example.edu,2026-10-09 11:00,Coach Daniels,Registration Help,COMPLETED
+EAB-50090,900390073,"Bryant, Destiny",destiny.bryant@students.example.edu,2026-10-15 09:00,Coach Daniels,Time Management,Completed
+EAB-50091,900390073,"Bryant, Destiny",destiny.bryant@students.example.edu,2026-11-09 10:00,Coach Rivers,Academic Planning,completed
+EAB-50092,900344129,"Bryant, Elijah",elijah.bryant@students.example.edu,2026-10-12 10:00,Coach Hamilton,Registration Help,Completed
+EAB-50093,900344129,"Bryant, Elijah",elijah.bryant@students.example.edu,2026-11-24 11:30,Coach Daniels,Registration Help,completed
+EAB-50094,900278051,"Sanders, Jordan",jordan.sanders@students.example.edu,2026-11-12 14:00,Coach Hamilton,Midterm Grade Concern,Completed
+EAB-50095,900278051,"Sanders, Jordan",jordan.sanders@students.example.edu,2026-10-24 15:00,Coach Daniels,Time Management,no-show
+EAB-50096,900278051,"Sanders, Jordan",jordan.sanders@students.example.edu,2026-09-29 15:30,Coach Rivers,Registration Help,NO-SHOW
+EAB-50097,900783522,"Sanders, Isaiah",isaiah.sanders@students.example.edu,2026-09-18 09:30,Coach Daniels,Study Skills,completed
+EAB-50098,900783522,"Sanders, Isaiah",isaiah.sanders@students.example.edu,2026-10-18 11:30,Coach Hamilton,Registration Help,Completed
+EAB-50099,900783522,"Sanders, Isaiah",isaiah.sanders@students.example.edu,2026-10-14 11:30,Coach Hamilton,Time Management,COMPLETED
+EAB-50100,900176869,"Tucker, Sasha",sasha.tucker@students.example.edu,2026-10-27 15:00,Coach Daniels,Registration Help,Completed
+EAB-50101,900176869,"Tucker, Sasha",sasha.tucker@students.example.edu,2026-09-02 10:00,Coach Rivers,Study Skills,NO-SHOW
+EAB-50102,900918533,"Dixon, Caleb",caleb.dixon@students.example.edu,2026-09-30 10:30,Coach Hamilton,Midterm Grade Concern,Cancelled
+EAB-50103,900918533,"Dixon, Caleb",caleb.dixon@students.example.edu,2026-10-19 10:30,Coach Hamilton,Time Management,Completed
+EAB-50104,,"Dixon, Caleb",caleb.dixon@students.example.edu,2026-11-10 14:30,Coach Rivers,Registration Help,completed
+EAB-50105,900918533,"Dixon, Caleb",caleb.dixon@students.example.edu,2026-09-21 15:30,Coach Daniels,Financial Aid Referral,no-show
+EAB-50106,900245496,"Brooks, Caleb",caleb.brooks@students.example.edu,2026-12-07 09:30,Coach Hamilton,Study Skills,Completed
+EAB-50107,900488210,"Sanders, Quincy",quincy.sanders@students.example.edu,2026-10-05 13:30,Coach Daniels,Study Skills,completed
+EAB-50108,900507315,"Hughes, Imani",imani.hughes@students.example.edu,2026-09-06 09:00,Coach Rivers,Time Management,completed
+EAB-50109,900507315,"Hughes, Imani",imani.hughes@students.example.edu,2026-11-21 15:30,Coach Hamilton,Time Management,NO-SHOW
+EAB-50110,900507315,"Hughes, Imani",imani.hughes@students.example.edu,2026-09-08 09:00,Coach Hamilton,Academic Planning,completed
+EAB-50111,900578995,"Price, Nia",nia.price@students.example.edu,2026-09-24 10:00,Coach Rivers,Time Management,no-show
+EAB-50112,900578995,"Price, Nia",nia.price@students.example.edu,2026-10-26 14:00,Coach Daniels,Registration Help,Completed
+EAB-50113,900578995,"Price, Nia",nia.price@students.example.edu,2026-09-26 09:00,Coach Daniels,Midterm Grade Concern,completed
+EAB-50114,900578995,"Price, Nia",nia.price@students.example.edu,2026-12-01 11:30,Coach Rivers,Academic Planning,NO-SHOW
+EAB-50115,900132453,"Simmons, Maya",maya.simmons@students.example.edu,2026-11-27 10:00,Coach Daniels,Academic Planning,COMPLETED
+EAB-50116,,"Simmons, Maya",maya.simmons@students.example.edu,2026-10-12 14:00,Coach Hamilton,Study Skills,Completed
+EAB-50117,900132453,"Simmons, Maya",maya.simmons@students.example.edu,2026-10-03 13:00,Coach Rivers,Registration Help,Completed
+EAB-50118,900711478,"Tucker, Terrence",terrence.tucker@students.example.edu,2026-11-26 13:30,Coach Daniels,Academic Planning,COMPLETED
+EAB-50119,900295813,"Pierce, Maya",maya.pierce@students.example.edu,2026-11-25 15:30,Coach Rivers,Registration Help,Completed
+EAB-50120,900295813,"Pierce, Maya",maya.pierce@students.example.edu,2026-11-03 09:00,Coach Daniels,Academic Planning,Completed
+EAB-50121,900295813,"Pierce, Maya",maya.pierce@students.example.edu,2026-10-16 09:30,Coach Hamilton,Time Management,Completed
+EAB-50122,900154670,"Graham, Jordan",jordan.graham@students.example.edu,2026-09-29 15:00,Coach Hamilton,Study Skills,Canceled
+EAB-50123,,"Graham, Jordan",jordan.graham@students.example.edu,2026-12-07 15:00,Coach Hamilton,Study Skills,COMPLETED
+EAB-50124,900292891,"Porter, Jada",jada.porter@students.example.edu,2026-11-04 15:30,Coach Rivers,Midterm Grade Concern,Completed
+EAB-50125,900292891,"Porter, Jada",jada.porter@students.example.edu,2026-12-05 11:00,Coach Rivers,Study Skills,Completed
+EAB-50126,900118394,"Hughes, Malik",malik.hughes@students.example.edu,2026-11-20 13:00,Coach Hamilton,Registration Help,NO-SHOW
+EAB-50127,900118394,"Hughes, Malik",malik.hughes@students.example.edu,2026-11-11 11:00,Coach Rivers,Academic Planning,NO-SHOW
+EAB-50128,900250929,"Harris, Tiana",tiana.harris@students.example.edu,2026-09-29 13:00,Coach Hamilton,Financial Aid Referral,completed
+EAB-50129,900824987,"Hayes, Darius",darius.hayes@students.example.edu,2026-09-05 14:30,Coach Hamilton,Registration Help,Completed
+EAB-50130,900824987,"Hayes, Darius",darius.hayes@students.example.edu,2026-11-23 13:00,Coach Daniels,Financial Aid Referral,COMPLETED
+EAB-50131,900824987,"Hayes, Darius",darius.hayes@students.example.edu,2026-09-16 13:30,Coach Daniels,Time Management,completed
+EAB-50132,900824987,"Hayes, Darius",darius.hayes@students.example.edu,2026-10-01 14:30,Coach Daniels,Time Management,No Show
+EAB-50133,,"Sanders, Nia",nia.sanders@students.example.edu,2026-10-14 14:00,Coach Daniels,Financial Aid Referral,COMPLETED
+EAB-50134,900368690,"Mitchell, Darius",darius.mitchell@students.example.edu,2026-12-03 11:00,Coach Hamilton,Financial Aid Referral,Canceled
+EAB-50135,900630549,"Graham, Cameron",cameron.graham@students.example.edu,2026-09-13 09:30,Coach Daniels,Midterm Grade Concern,no-show
+EAB-50136,900236291,"Mitchell, Kiara",kiara.mitchell@students.example.edu,2026-10-23 11:30,Coach Daniels,Registration Help,completed
+EAB-50137,900236291,"Mitchell, Kiara",kiara.mitchell@students.example.edu,2026-08-24 09:30,Coach Hamilton,Midterm Grade Concern,Canceled
+EAB-50138,900738323,"Bennett, Terrence",terrence.bennett@students.example.edu,2026-09-13 15:30,Coach Hamilton,Academic Planning,Canceled
+EAB-50139,900738323,"Bennett, Terrence",terrence.bennett@students.example.edu,2026-09-14 09:00,Coach Hamilton,Midterm Grade Concern,completed
+EAB-50140,900738323,"Bennett, Terrence",terrence.bennett@students.example.edu,2026-09-29 10:30,Coach Rivers,Midterm Grade Concern,No Show
+EAB-50141,900906079,"Simmons, Malik",malik.simmons@students.example.edu,2026-10-27 14:00,Coach Hamilton,Financial Aid Referral,completed
+EAB-50142,900835727,"Tucker, Quincy",quincy.tucker@students.example.edu,2026-11-20 10:00,Coach Rivers,Time Management,no-show
+EAB-50143,,"Tucker, Quincy",quincy.tucker@students.example.edu,2026-10-17 11:00,Coach Hamilton,Time Management,Completed
+EAB-50144,900526105,"Hayes, Malik",malik.hayes@students.example.edu,2026-12-07 15:30,Coach Daniels,Study Skills,Completed
+EAB-50145,900913502,"Graham, Jada",jada.graham@students.example.edu,2026-10-12 15:00,Coach Hamilton,Academic Planning,COMPLETED
+EAB-50146,900506998,"Mitchell, Miles",miles.mitchell@students.example.edu,2026-11-29 15:00,Coach Rivers,Academic Planning,completed
+EAB-50147,900544200,"Washington, Jordan",jordan.washington@students.example.edu,2026-11-24 09:00,Coach Daniels,Academic Planning,COMPLETED
+EAB-50148,900544200,"Washington, Jordan",jordan.washington@students.example.edu,2026-08-25 09:00,Coach Hamilton,Registration Help,completed
+EAB-50149,900837040,"Dixon, Elijah",elijah.dixon@students.example.edu,2026-09-30 11:00,Coach Daniels,Time Management,No Show
+EAB-50150,900123,"Nobody, Test",test.nobody@students.example.edu,2026-10-12 10:00,Coach Rivers,Study Skills,Completed
+EAB-50151,900364515,"Simmons, Layla",layla.simmons@students.example.edu,2026-10-13 10:00,Coach Rivers,Study Skills,Rescheduled

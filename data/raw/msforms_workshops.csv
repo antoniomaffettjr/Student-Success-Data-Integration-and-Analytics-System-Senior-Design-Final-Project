@@ -1,0 +1,166 @@
+ID,Start time,Email,Name,Student ID (900#),Which workshop are you attending?
+1,02/04/2026 12:03:00,destiny.simmons@students.example.edu,Destiny Simmons,900322284,"Study Smarter, Not Harder"
+2,02/04/2026 12:04:00,zoe.coleman@students.example.edu,Zoe Coleman,900718370,"Study Smarter, Not Harder"
+3,02/04/2026 12:12:00,caleb.patterson@students.example.edu,Caleb Patterson,,"Study Smarter, Not Harder"
+4,02/04/2026 12:18:00,layla.gaines@students.example.edu,Layla Gaines,900782001,"Study Smarter, Not Harder"
+5,02/04/2026 12:02:00,isaiah.gaines@students.example.edu,Isaiah Gaines,900844055,"Study Smarter, Not Harder"
+6,02/04/2026 12:16:00,aaliyah.ellis@students.example.edu,Aaliyah Ellis,,"Study Smarter, Not Harder"
+7,02/04/2026 12:23:00,caleb.brooks@students.example.edu,Caleb Brooks,900245496,"Study Smarter, Not Harder"
+8,02/04/2026 12:13:00,maya.pierce@students.example.edu,Maya Pierce,900295813,"Study Smarter, Not Harder"
+9,02/04/2026 12:11:00,tiana.harris@students.example.edu,Tiana Harris,900250929,"Study Smarter, Not Harder"
+10,02/04/2026 12:02:00,cameron.hayes@students.example.edu,Cameron Hayes,900716655,"Study Smarter, Not Harder"
+11,02/04/2026 12:09:00,sasha.patterson@students.example.edu,Sasha Patterson,900820550,"Study Smarter, Not Harder"
+12,02/04/2026 12:04:00,layla.tucker@students.example.edu,Layla Tucker,468441,"Study Smarter, Not Harder"
+13,02/04/2026 12:04:00,layla.tucker@students.example.edu,Layla Tucker,468441,"Study Smarter, Not Harder"
+14,02/04/2026 12:04:00,isaiah.wallace@students.example.edu,Isaiah Wallace,900543224,"Study Smarter, Not Harder"
+15,02/04/2026 12:04:00,isaiah.wallace@students.example.edu,Isaiah Wallace,900543224,"Study Smarter, Not Harder"
+16,03/02/2026 12:14:00,nia.jenkins@students.example.edu,Nia Jenkins,900662250,Midterm Survival Kit
+17,03/02/2026 12:03:00,nia.bryant@students.example.edu,Nia Bryant,900758974,Midterm Survival Kit
+18,03/02/2026 12:22:00,caleb.patterson@students.example.edu,Caleb Patterson,900215601,Midterm Survival Kit
+19,03/02/2026 12:13:00,layla.gaines@students.example.edu,Layla Gaines,,Midterm Survival Kit
+20,03/02/2026 12:22:00,simone.dixon@students.example.edu,Simone Dixon,900683662,Midterm Survival Kit
+21,03/02/2026 12:11:00,caleb.jenkins@students.example.edu,Caleb Jenkins,900351128,Midterm Survival Kit
+22,03/02/2026 12:23:00,jordan.sanders@students.example.edu,Jordan Sanders,900278051,Midterm Survival Kit
+23,03/02/2026 12:18:00,isaiah.sanders@students.example.edu,Isaiah Sanders,900783522,Midterm Survival Kit
+24,03/02/2026 12:16:00,caleb.brooks@students.example.edu,Caleb Brooks,90024549,Midterm Survival Kit
+25,03/02/2026 12:11:00,imani.hughes@students.example.edu,Imani Hughes,900507315,Midterm Survival Kit
+26,03/02/2026 12:16:00,nia.price@students.example.edu,Nia Price,900578995,Midterm Survival Kit
+27,03/02/2026 12:24:00,maya.simmons@students.example.edu,Maya Simmons,900132453,Midterm Survival Kit
+28,03/02/2026 12:18:00,terrence.tucker@students.example.edu,Terrence Tucker,900711478,Midterm Survival Kit
+29,03/02/2026 12:23:00,jordan.graham@students.example.edu,Jordan Graham,900154670,Midterm Survival Kit
+30,03/02/2026 12:25:00,aaliyah.dixon@students.example.edu,Aaliyah Dixon,900455995,Midterm Survival Kit
+31,03/02/2026 12:22:00,sasha.patterson@students.example.edu,Sasha Patterson,900820550,Midterm Survival Kit
+32,03/02/2026 12:22:00,cameron.graham@students.example.edu,Cameron Graham,900630549,Midterm Survival Kit
+33,03/02/2026 12:21:00,malik.hayes@students.example.edu,Malik Hayes,900526105,Midterm Survival Kit
+34,03/25/2026 12:01:00,layla.simmons@students.example.edu,Layla Simmons,900364515,Time Management Bootcamp
+35,03/25/2026 12:01:00,layla.simmons@students.example.edu,Layla Simmons,900364515,Time Management Bootcamp
+36,03/25/2026 12:02:00,destiny.simmons@students.example.edu,Destiny Simmons,900322284,Time Management Bootcamp
+37,03/25/2026 12:08:00,maya.hayes@students.example.edu,Maya Hayes,900572417,Time Management Bootcamp
+38,03/25/2026 12:25:00,imani.tucker@students.example.edu,Imani Tucker,900199439,Time Management Bootcamp
+39,03/25/2026 12:17:00,nia.bryant@students.example.edu,Nia Bryant,900758974,Time Management Bootcamp
+40,03/25/2026 12:08:00,caleb.patterson@students.example.edu,Caleb Patterson,900215601,Time Management Bootcamp
+41,03/25/2026 12:04:00,elijah.reed@students.example.edu,Elijah Reed,900426660,Time Management Bootcamp
+42,03/25/2026 12:13:00,simone.dixon@students.example.edu,Simone Dixon,683662,Time Management Bootcamp
+43,03/25/2026 12:13:00,gabrielle.jenkins@students.example.edu,Gabrielle Jenkins,900773027,Time Management Bootcamp
+44,03/25/2026 12:14:00,jada.harris@students.example.edu,Jada Harris,900164719,Time Management Bootcamp
+45,03/25/2026 12:07:00,sasha.dixon@students.example.edu,Sasha Dixon,900878821,Time Management Bootcamp
+46,03/25/2026 12:02:00,sasha.tucker@students.example.edu,Sasha Tucker,900176869,Time Management Bootcamp
+47,03/25/2026 12:12:00,caleb.dixon@students.example.edu,Caleb Dixon,918533,Time Management Bootcamp
+48,03/25/2026 12:07:00,caleb.brooks@students.example.edu,Caleb Brooks,900245496,Time Management Bootcamp
+49,03/25/2026 12:23:00,quincy.sanders@students.example.edu,Quincy Sanders,900488210,Time Management Bootcamp
+50,03/25/2026 12:00:00,imani.hughes@students.example.edu,Imani Hughes,900507315,Time Management Bootcamp
+51,03/25/2026 12:22:00,terrence.tucker@students.example.edu,Terrence Tucker,900711478,Time Management Bootcamp
+52,03/25/2026 12:23:00,jordan.graham@students.example.edu,Jordan Graham,900154670,Time Management Bootcamp
+53,03/25/2026 12:02:00,darius.hayes@students.example.edu,Darius Hayes,900824987,Time Management Bootcamp
+54,03/25/2026 12:24:00,sasha.patterson@students.example.edu,Sasha Patterson,900820550,Time Management Bootcamp
+55,03/25/2026 12:23:00,jada.graham@students.example.edu,Jada Graham,900913502,Time Management Bootcamp
+56,03/25/2026 12:20:00,miles.mitchell@students.example.edu,Miles Mitchell,900506998,Time Management Bootcamp
+57,03/25/2026 12:00:00,elijah.dixon@students.example.edu,Elijah Dixon,900837040,Time Management Bootcamp
+58,04/22/2026 12:10:00,maya.sanders@students.example.edu,Maya Sanders,900456645,Finals Week Game Plan
+59,04/22/2026 12:10:00,maya.sanders@students.example.edu,Maya Sanders,900456645,Finals Week Game Plan
+60,04/22/2026 12:10:00,maya.hayes@students.example.edu,Maya Hayes,900572417,Finals Week Game Plan
+61,04/22/2026 12:02:00,imani.tucker@students.example.edu,Imani Tucker,900199439,Finals Week Game Plan
+62,04/22/2026 12:11:00,nia.bryant@students.example.edu,Nia Bryant,900758974,Finals Week Game Plan
+63,04/22/2026 12:13:00,caleb.patterson@students.example.edu,Caleb Patterson,900215601,Finals Week Game Plan
+64,04/22/2026 12:18:00,layla.gaines@students.example.edu,Layla Gaines,900782001,Finals Week Game Plan
+65,04/22/2026 12:00:00,amara.washington@students.example.edu,Amara Washington,900452114,Finals Week Game Plan
+66,04/22/2026 12:22:00,miles.gaines@students.example.edu,Miles Gaines,,Finals Week Game Plan
+67,04/22/2026 12:05:00,isaiah.sanders@students.example.edu,Isaiah Sanders,900783522,Finals Week Game Plan
+68,04/22/2026 12:24:00,quincy.sanders@students.example.edu,Quincy Sanders,900488210,Finals Week Game Plan
+69,04/22/2026 12:24:00,imani.hughes@students.example.edu,Imani Hughes,900507315,Finals Week Game Plan
+70,04/22/2026 12:24:00,imani.hughes@students.example.edu,Imani Hughes,900507315,Finals Week Game Plan
+71,04/22/2026 12:17:00,tiana.harris@students.example.edu,Tiana Harris,900250929,Finals Week Game Plan
+72,04/22/2026 12:06:00,nia.sanders@students.example.edu,Nia Sanders,900762802,Finals Week Game Plan
+73,04/22/2026 12:15:00,sasha.patterson@students.example.edu,Sasha Patterson,900820550,Finals Week Game Plan
+74,04/22/2026 12:15:00,cameron.graham@students.example.edu,Cameron Graham,900630549,Finals Week Game Plan
+75,04/22/2026 12:04:00,malik.simmons@students.example.edu,Malik Simmons,906079,Finals Week Game Plan
+76,04/22/2026 12:10:00,maya.reed@students.example.edu,Maya Reed,900634300,Finals Week Game Plan
+77,04/22/2026 12:06:00,quincy.tucker@students.example.edu,Quincy Tucker,900835727,Finals Week Game Plan
+78,04/22/2026 12:01:00,miles.mitchell@students.example.edu,Miles Mitchell,900506998,Finals Week Game Plan
+79,04/22/2026 12:16:00,elijah.dixon@students.example.edu,Elijah Dixon,900837040,Finals Week Game Plan
+80,08/26/2026 12:14:00,destiny.simmons@students.example.edu,Destiny Simmons,900322284,Welcome Back: Goal Setting
+81,08/26/2026 12:13:00,nia.jenkins@students.example.edu,Nia Jenkins,900662250,Welcome Back: Goal Setting
+82,08/26/2026 12:02:00,caleb.patterson@students.example.edu,Caleb Patterson,900215601,Welcome Back: Goal Setting
+83,08/26/2026 12:22:00,layla.gaines@students.example.edu,Layla Gaines,900782001,Welcome Back: Goal Setting
+84,08/26/2026 12:03:00,simone.dixon@students.example.edu,Simone Dixon,900683662,Welcome Back: Goal Setting
+85,08/26/2026 12:00:00,caleb.jenkins@students.example.edu,Caleb Jenkins,900351128,Welcome Back: Goal Setting
+86,08/26/2026 12:10:00,amara.washington@students.example.edu,Amara Washington,900452114,Welcome Back: Goal Setting
+87,08/26/2026 12:04:00,kiara.bennett@students.example.edu,Kiara Bennett,900351632,Welcome Back: Goal Setting
+88,08/26/2026 12:18:00,elijah.bryant@students.example.edu,Elijah Bryant,900344129,Welcome Back: Goal Setting
+89,08/26/2026 12:17:00,isaiah.sanders@students.example.edu,Isaiah Sanders,783522,Welcome Back: Goal Setting
+90,08/26/2026 12:03:00,sasha.tucker@students.example.edu,Sasha Tucker,900176869,Welcome Back: Goal Setting
+91,08/26/2026 12:14:00,quincy.sanders@students.example.edu,Quincy Sanders,488210,Welcome Back: Goal Setting
+92,08/26/2026 12:25:00,imani.hughes@students.example.edu,Imani Hughes,900507315,Welcome Back: Goal Setting
+93,08/26/2026 12:24:00,maya.simmons@students.example.edu,Maya Simmons,900132453,Welcome Back: Goal Setting
+94,08/26/2026 12:11:00,terrence.tucker@students.example.edu,Terrence Tucker,90071147,Welcome Back: Goal Setting
+95,08/26/2026 12:02:00,tiana.harris@students.example.edu,Tiana Harris,900250929,Welcome Back: Goal Setting
+96,08/26/2026 12:14:00,aaliyah.dixon@students.example.edu,Aaliyah Dixon,900455995,Welcome Back: Goal Setting
+97,08/26/2026 12:19:00,xavier.harris@students.example.edu,Xavier Harris,900791129,Welcome Back: Goal Setting
+98,08/26/2026 12:10:00,terrence.bennett@students.example.edu,Terrence Bennett,900738323,Welcome Back: Goal Setting
+99,08/26/2026 12:25:00,quincy.tucker@students.example.edu,Quincy Tucker,900835727,Welcome Back: Goal Setting
+100,08/26/2026 12:25:00,jada.graham@students.example.edu,Jada Graham,900913502,Welcome Back: Goal Setting
+101,09/16/2026 12:08:00,destiny.hayes@students.example.edu,Destiny Hayes,900838726,Note-Taking That Works
+102,09/16/2026 12:18:00,imani.tucker@students.example.edu,Imani Tucker,900199439,Note-Taking That Works
+103,09/16/2026 12:18:00,imani.tucker@students.example.edu,Imani Tucker,900199439,Note-Taking That Works
+104,09/16/2026 12:18:00,caleb.patterson@students.example.edu,Caleb Patterson,,Note-Taking That Works
+105,09/16/2026 12:22:00,elijah.reed@students.example.edu,Elijah Reed,900426660,Note-Taking That Works
+106,09/16/2026 12:01:00,simone.dixon@students.example.edu,Simone Dixon,900683662,Note-Taking That Works
+107,09/16/2026 12:12:00,quincy.hughes@students.example.edu,Quincy Hughes,900692897,Note-Taking That Works
+108,09/16/2026 12:00:00,caleb.jenkins@students.example.edu,Caleb Jenkins,900351128,Note-Taking That Works
+109,09/16/2026 12:04:00,sasha.dixon@students.example.edu,Sasha Dixon,900878821,Note-Taking That Works
+110,09/16/2026 12:13:00,elijah.bryant@students.example.edu,Elijah Bryant,90034412,Note-Taking That Works
+111,09/16/2026 12:10:00,sasha.tucker@students.example.edu,Sasha Tucker,176869,Note-Taking That Works
+112,09/16/2026 12:04:00,caleb.brooks@students.example.edu,Caleb Brooks,900245496,Note-Taking That Works
+113,09/16/2026 12:04:00,tiana.harris@students.example.edu,Tiana Harris,900250929,Note-Taking That Works
+114,09/16/2026 12:21:00,aaliyah.dixon@students.example.edu,Aaliyah Dixon,900455995,Note-Taking That Works
+115,09/16/2026 12:22:00,darius.mitchell@students.example.edu,Darius Mitchell,900368690,Note-Taking That Works
+116,09/16/2026 12:10:00,cameron.graham@students.example.edu,Cameron Graham,900630549,Note-Taking That Works
+117,09/16/2026 12:02:00,terrence.bennett@students.example.edu,Terrence Bennett,900738323,Note-Taking That Works
+118,09/16/2026 12:13:00,isaiah.wallace@students.example.edu,Isaiah Wallace,543224,Note-Taking That Works
+119,09/16/2026 12:10:00,malik.simmons@students.example.edu,Malik Simmons,900906079,Note-Taking That Works
+120,09/16/2026 12:17:00,maya.reed@students.example.edu,Maya Reed,900634300,Note-Taking That Works
+121,10/07/2026 12:17:00,maya.hayes@students.example.edu,Maya Hayes,900572417,Midterm Survival Kit
+122,10/07/2026 12:19:00,nia.bryant@students.example.edu,Nia Bryant,900758974,Midterm Survival Kit
+123,10/07/2026 12:11:00,simone.dixon@students.example.edu,Simone Dixon,90068366,Midterm Survival Kit
+124,10/07/2026 12:25:00,jada.harris@students.example.edu,Jada Harris,900164719,Midterm Survival Kit
+125,10/07/2026 12:12:00,kiara.bennett@students.example.edu,Kiara Bennett,900351632,Midterm Survival Kit
+126,10/07/2026 12:09:00,elijah.bryant@students.example.edu,Elijah Bryant,900344129,Midterm Survival Kit
+127,10/07/2026 12:07:00,isaiah.sanders@students.example.edu,Isaiah Sanders,783522,Midterm Survival Kit
+128,10/07/2026 12:12:00,terrence.tucker@students.example.edu,Terrence Tucker,90071147,Midterm Survival Kit
+129,10/07/2026 12:14:00,jada.porter@students.example.edu,Jada Porter,900292891,Midterm Survival Kit
+130,10/07/2026 12:08:00,sasha.patterson@students.example.edu,Sasha Patterson,900820550,Midterm Survival Kit
+131,10/07/2026 12:02:00,xavier.harris@students.example.edu,Xavier Harris,900791129,Midterm Survival Kit
+132,10/07/2026 12:11:00,terrence.bennett@students.example.edu,Terrence Bennett,900738323,Midterm Survival Kit
+133,10/07/2026 12:07:00,maya.reed@students.example.edu,Maya Reed,900634300,Midterm Survival Kit
+134,10/28/2026 12:22:00,layla.simmons@students.example.edu,Layla Simmons,900364515,Beating Procrastination
+135,10/28/2026 12:18:00,nia.jenkins@students.example.edu,Nia Jenkins,,Beating Procrastination
+136,10/28/2026 12:01:00,caleb.patterson@students.example.edu,Caleb Patterson,900215601,Beating Procrastination
+137,10/28/2026 12:05:00,caleb.sanders@students.example.edu,Caleb Sanders,900599356,Beating Procrastination
+138,10/28/2026 12:11:00,gabrielle.jenkins@students.example.edu,Gabrielle Jenkins,900773027,Beating Procrastination
+139,10/28/2026 12:25:00,miles.gaines@students.example.edu,Miles Gaines,90081321,Beating Procrastination
+140,10/28/2026 12:03:00,gabrielle.hughes@students.example.edu,Gabrielle Hughes,900134462,Beating Procrastination
+141,10/28/2026 12:22:00,jordan.sanders@students.example.edu,Jordan Sanders,900278051,Beating Procrastination
+142,10/28/2026 12:14:00,jordan.graham@students.example.edu,Jordan Graham,90015467,Beating Procrastination
+143,10/28/2026 12:02:00,cameron.hayes@students.example.edu,Cameron Hayes,90071665,Beating Procrastination
+144,10/28/2026 12:20:00,nia.sanders@students.example.edu,Nia Sanders,900762802,Beating Procrastination
+145,10/28/2026 12:16:00,terrence.bennett@students.example.edu,Terrence Bennett,900738323,Beating Procrastination
+146,10/28/2026 12:22:00,malik.simmons@students.example.edu,Malik Simmons,900906079,Beating Procrastination
+147,10/28/2026 12:01:00,maya.reed@students.example.edu,Maya Reed,900634300,Beating Procrastination
+148,10/28/2026 12:22:00,jada.graham@students.example.edu,Jada Graham,900913502,Beating Procrastination
+149,10/28/2026 12:16:00,miles.mitchell@students.example.edu,Miles Mitchell,900506998,Beating Procrastination
+150,11/18/2026 12:13:00,imani.tucker@students.example.edu,Imani Tucker,900199439,Finals Week Game Plan
+151,11/18/2026 12:19:00,cameron.sanders@students.example.edu,Cameron Sanders,900935380,Finals Week Game Plan
+152,11/18/2026 12:18:00,caleb.jenkins@students.example.edu,Caleb Jenkins,,Finals Week Game Plan
+153,11/18/2026 12:23:00,kiara.bennett@students.example.edu,Kiara Bennett,900351632,Finals Week Game Plan
+154,11/18/2026 12:08:00,aaliyah.ellis@students.example.edu,Aaliyah Ellis,900551954,Finals Week Game Plan
+155,11/18/2026 12:17:00,isaiah.sanders@students.example.edu,Isaiah Sanders,900783522,Finals Week Game Plan
+156,11/18/2026 12:01:00,jordan.graham@students.example.edu,Jordan Graham,154670,Finals Week Game Plan
+157,11/18/2026 12:02:00,brianna.jenkins@students.example.edu,Brianna Jenkins,900638851,Finals Week Game Plan
+158,11/18/2026 12:18:00,tiana.harris@students.example.edu,Tiana Harris,900250929,Finals Week Game Plan
+159,11/18/2026 12:10:00,cameron.hayes@students.example.edu,Cameron Hayes,900716655,Finals Week Game Plan
+160,11/18/2026 12:01:00,darius.mitchell@students.example.edu,Darius Mitchell,900368690,Finals Week Game Plan
+161,11/18/2026 12:19:00,cameron.graham@students.example.edu,Cameron Graham,900630549,Finals Week Game Plan
+162,11/18/2026 12:07:00,terrence.bennett@students.example.edu,Terrence Bennett,900738323,Finals Week Game Plan
+163,11/18/2026 12:19:00,miles.mitchell@students.example.edu,Miles Mitchell,,Finals Week Game Plan
+164,11/18/2026 12:20:00,elijah.dixon@students.example.edu,Elijah Dixon,900837040,Finals Week Game Plan
+165,10/07/2026 12:05:00,visitor@gmail.com,Guest Visitor,,Midterm Survival Kit

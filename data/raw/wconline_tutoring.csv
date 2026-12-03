@@ -1,0 +1,693 @@
+Appointment ID,Student ID,Client Email,Client Name,Course,Appointment Date,Length,Location
+WC-10086,900844055,isaiah.gaines@students.example.edu,"Gaines, Isaiah",Psyc 1101 - Introduction to Psychology,04/23/2026,30,In Person
+WC-10314,  900526105 ,malik.hayes@students.example.edu,"Hayes, Malik",chem1111,02/02/2026,30,online
+WC-10145,900278051,jordan.sanders@students.example.edu,"Sanders, Jordan",MATH-1113,03/08/2026,45 min,Tutoring Center
+WC-10164,  900245496 ,caleb.brooks@students.example.edu,"Brooks, Caleb",BIOL-1107,03/22/2026,60 min,online
+WC-10156,900176869,sasha.tucker@students.example.edu,"Tucker, Sasha",chem1111,02/14/2026,30,In Person
+WC-10204,900711478,terrence.tucker@students.example.edu,"Tucker, Terrence",MATH-1113,04/25/2026,45,Tutoring Center
+WC-10200,900132453,maya.simmons@students.example.edu,"Simmons, Maya",ENGL 1101,02/22/2026,45 min,Tutoring Center
+WC-10047,  900215601 ,caleb.patterson@students.example.edu,"Patterson, Caleb",ENGL 1101,02/13/2026,45,Online
+WC-10157,900918533,caleb.dixon@students.example.edu,"Dixon, Caleb",BIOL-1107,04/01/2026,60 min,In Person
+WC-10420,900599356,caleb.sanders@students.example.edu,"Sanders, Caleb",math1113,10/25/2026,30 min,Online
+WC-10396,900758974,nia.bryant@students.example.edu,"Bryant, Nia",Engl 1101 - English Composition I,11/11/2026,60,Tutoring Center
+WC-10024,900-66-2250,nia.jenkins@students.example.edu,"Jenkins, Nia",MATH 1111,03/11/2026,45,Online
+WC-10103,,caleb.jenkins@students.example.edu,"Jenkins, Caleb",MATH-1113,02/16/2026,60,online
+WC-10322,900913502,jada.graham@students.example.edu,"Graham, Jada",chem1111,02/04/2026,30,In Person
+WC-10122,900813210,miles.gaines@students.example.edu,"Gaines, Miles",Chem 1111 - General Chemistry I,04/09/2026,90,Online
+WC-10401,  900215601 ,caleb.patterson@students.example.edu,"Patterson, Caleb",Psyc 1101 - Introduction to Psychology,10/07/2026,60 min,Tutoring Center
+WC-10428,900-84-4055,isaiah.gaines@students.example.edu,"Gaines, Isaiah",ENGL 1101,11/17/2026,45,In Person
+WC-10133,900344129,elijah.bryant@students.example.edu,"Bryant, Elijah",MATH 1111,04/30/2026,30,Online
+WC-10190,,maya.simmons@students.example.edu,"Simmons, Maya",BIOL-1107,04/17/2026,60,online
+WC-10586,900820550,sasha.patterson@students.example.edu,"Patterson, Sasha",CHEM 1111,09/10/2026,60,Tutoring Center
+WC-10591,900820550,sasha.patterson@students.example.edu,"Patterson, Sasha",MATH-1113,12/06/2026,30,Tutoring Center
+WC-10372,900572417,maya.hayes@students.example.edu,"Hayes, Maya",ECON-2105,09/01/2026,30 min,Tutoring Center
+WC-10096,  900773027 ,gabrielle.jenkins@students.example.edu,"Jenkins, Gabrielle",econ2105,03/21/2026,30 min,Online
+WC-10641,900906079,malik.simmons@students.example.edu,"Simmons, Malik",chem1111,11/01/2026,45 min,Tutoring Center
+WC-10355,900322284,destiny.simmons@students.example.edu,"Simmons, Destiny",Csc 1301 - Principles of Computer Science I,10/22/2026,30,In Person
+WC-10064,900599356,caleb.sanders@students.example.edu,"Sanders, Caleb",chem1111,03/01/2026,45,Online
+WC-10152,900-78-3522,isaiah.sanders@students.example.edu,"Sanders, Isaiah",chem1111,02/27/2026,45 min,In Person
+WC-10236,900824987,darius.hayes@students.example.edu,"Hayes, Darius",CHEM-1111,04/25/2026,60,online
+WC-10567,,nia.sanders@students.example.edu,"Sanders, Nia",BIOL-1107,10/08/2026,45,In Person
+WC-10106,900-35-1128,caleb.jenkins@students.example.edu,"Jenkins, Caleb",math1113,02/22/2026,60,Online
+WC-10532,900154670,jordan.graham@students.example.edu,"Graham, Jordan",BIOL-1107,11/29/2026,60,online
+WC-10679,900-83-7040,elijah.dixon@students.example.edu,"Dixon, Elijah",CHEM 1111,10/19/2026,30 min,Online
+WC-10491,  900488210 ,quincy.sanders@students.example.edu,"Sanders, Quincy",Chem 1111 - General Chemistry I,09/13/2026,60,Online
+WC-10256,900791129,xavier.harris@students.example.edu,"Harris, Xavier",MATH 1113,02/07/2026,45 min,Online
+WC-10345,900456645,maya.sanders@students.example.edu,"Sanders, Maya",CHEM 1111,09/04/2026,30,Online
+WC-10071,,elijah.reed@students.example.edu,"Reed, Elijah",MATH 1113,04/06/2026,30 min,Online
+WC-10108,900351128,caleb.jenkins@students.example.edu,"Jenkins, Caleb",MATH 1113,04/30/2026,60 min,In Person
+WC-10057,900782001,layla.gaines@students.example.edu,"Gaines, Layla",engl1101,02/22/2026,30,online
+WC-10348,900456645,maya.sanders@students.example.edu,"Sanders, Maya",chem1111,10/17/2026,90 min,Online
+WC-10435,900844055,isaiah.gaines@students.example.edu,"Gaines, Isaiah",Math 1113 - Precalculus,09/06/2026,60 min,Tutoring Center
+WC-10274,900-63-0549,cameron.graham@students.example.edu,"Graham, Cameron",CHEM 1111,02/06/2026,90 min,online
+WC-10199,,maya.simmons@students.example.edu,"Simmons, Maya",Engl 1101 - English Composition I,03/03/2026,60,In Person
+WC-10143,900278051,jordan.sanders@students.example.edu,"Sanders, Jordan",MATH-1113,03/17/2026,60 min,In Person
+WC-10079,  900844055 ,isaiah.gaines@students.example.edu,"Gaines, Isaiah",BIOL-1107,03/25/2026,90,In Person
+WC-10087,900844055,isaiah.gaines@students.example.edu,"Gaines, Isaiah",PSYC-1101,03/17/2026,60,Tutoring Center
+WC-10316,900913502,jada.graham@students.example.edu,"Graham, Jada",MATH 1111,03/12/2026,30 min,In Person
+WC-10655,  900913502 ,jada.graham@students.example.edu,"Graham, Jada",BIOL 1107,10/05/2026,90 min,Online
+WC-10232,900824987,darius.hayes@students.example.edu,"Hayes, Darius",Math 1111 - College Algebra,03/29/2026,90,online
+WC-10618,900-73-8323,terrence.bennett@students.example.edu,"Bennett, Terrence",Math 1111 - College Algebra,11/13/2026,45 min,online
+WC-10341,900-83-7040,elijah.dixon@students.example.edu,"Dixon, Elijah",CSC 1301,02/06/2026,30,In Person
+WC-10224,900250929,tiana.harris@students.example.edu,"Harris, Tiana",CSC-1301,03/08/2026,60 min,Online
+WC-10251,900820550,sasha.patterson@students.example.edu,"Patterson, Sasha",Econ 2105 - Principles of Macroeconomics,03/04/2026,30 min,Tutoring Center
+WC-10173,,quincy.sanders@students.example.edu,"Sanders, Quincy",math1113,04/07/2026,30 min,In Person
+WC-10351,900322284,destiny.simmons@students.example.edu,"Simmons, Destiny",BIOL-1107,10/19/2026,90 min,online
+WC-10168,900245496,caleb.brooks@students.example.edu,"Brooks, Caleb",biol1107,03/04/2026,60,In Person
+WC-10674,900544200,jordan.washington@students.example.edu,"Washington, Jordan",ECON 2105,10/30/2026,30,In Person
+WC-10367,900662250,nia.jenkins@students.example.edu,"Jenkins, Nia",PSYC-1101,09/23/2026,90,Tutoring Center
+WC-10304,900835727,quincy.tucker@students.example.edu,"Tucker, Quincy",CHEM-1111,04/04/2026,45 min,In Person
+WC-10633,  900906079 ,malik.simmons@students.example.edu,"Simmons, Malik",biol1107,10/07/2026,90 min,Tutoring Center
+WC-10241,900762802,nia.sanders@students.example.edu,"Sanders, Nia",CHEM 1111,04/02/2026,30 min,Online
+WC-10285,  900738323 ,terrence.bennett@students.example.edu,"Bennett, Terrence",Engl 1101 - English Composition I,02/18/2026,30,Tutoring Center
+WC-10429,900844055,isaiah.gaines@students.example.edu,"Gaines, Isaiah",Math 1113 - Precalculus,09/04/2026,60,In Person
+WC-10536,900118394,malik.hughes@students.example.edu,"Hughes, Malik",math1113,09/21/2026,60,In Person
+WC-10556,900-82-4987,darius.hayes@students.example.edu,"Hayes, Darius",Chem 1111 - General Chemistry I,11/07/2026,45 min,online
+WC-10483,900-91-8533,caleb.dixon@students.example.edu,"Dixon, Caleb",CHEM-1111,10/05/2026,60,online
+WC-10673,900544200,jordan.washington@students.example.edu,"Washington, Jordan",MATH-1111,11/26/2026,60 min,Tutoring Center
+WC-10512,900132453,maya.simmons@students.example.edu,"Simmons, Maya",ECON 2105,09/05/2026,60 min,Online
+WC-10041,900215601,caleb.patterson@students.example.edu,"Patterson, Caleb",biol1107,02/18/2026,30 min,In Person
+WC-10493,  900488210 ,quincy.sanders@students.example.edu,"Sanders, Quincy",MATH 1111,11/03/2026,30,In Person
+WC-10178,900507315,imani.hughes@students.example.edu,"Hughes, Imani",Chem 1111 - General Chemistry I,04/02/2026,60 min,Online
+WC-10172,900488210,quincy.sanders@students.example.edu,"Sanders, Quincy",MATH 1113,02/09/2026,90,online
+WC-10668,900506998,miles.mitchell@students.example.edu,"Mitchell, Miles",MATH 1111,11/11/2026,60,Online
+WC-10354,900322284,destiny.simmons@students.example.edu,"Simmons, Destiny",CSC-1301,09/18/2026,60,Tutoring Center
+WC-10245,900368690,darius.mitchell@students.example.edu,"Mitchell, Darius",CHEM 1111,03/28/2026,90,Online
+WC-10471,900-34-4129,elijah.bryant@students.example.edu,"Bryant, Elijah",math1113,10/13/2026,30 min,In Person
+WC-10247,900820550,sasha.patterson@students.example.edu,"Patterson, Sasha",econ2105,02/18/2026,90 min,Online
+WC-10264,900791129,xavier.harris@students.example.edu,"Harris, Xavier",BIOL 1107,04/06/2026,30,In Person
+WC-10669,900544200,jordan.washington@students.example.edu,"Washington, Jordan",MATH 1111,10/22/2026,30 min,In Person
+WC-10623,900-73-8323,terrence.bennett@students.example.edu,"Bennett, Terrence",MATH 1113,10/01/2026,90 min,Online
+WC-10177,900507315,imani.hughes@students.example.edu,"Hughes, Imani",Math 1113 - Precalculus,02/16/2026,60 min,In Person
+WC-10303,900835727,quincy.tucker@students.example.edu,"Tucker, Quincy",CHEM-1111,03/30/2026,90 min,Tutoring Center
+WC-10524,,terrence.tucker@students.example.edu,"Tucker, Terrence",PSYC 1101,11/16/2026,90,In Person
+WC-10537,900118394,malik.hughes@students.example.edu,"Hughes, Malik",MATH-1113,10/10/2026,90,online
+WC-10559,,darius.hayes@students.example.edu,"Hayes, Darius",CHEM 1111,09/16/2026,60 min,online
+WC-10254,900791129,xavier.harris@students.example.edu,"Harris, Xavier",econ2105,04/19/2026,30 min,Tutoring Center
+WC-10205,900711478,terrence.tucker@students.example.edu,"Tucker, Terrence",MATH-1113,05/03/2026,60 min,online
+WC-10182,900578995,nia.price@students.example.edu,"Price, Nia",chem1111,04/19/2026,30 min,Tutoring Center
+WC-10548,,cameron.hayes@students.example.edu,"Hayes, Cameron",CSC 1301,10/21/2026,30 min,online
+WC-10040,900215601,caleb.patterson@students.example.edu,"Patterson, Caleb",biol1107,03/19/2026,60,Online
+WC-10186,900578995,nia.price@students.example.edu,"Price, Nia",Chem 1111 - General Chemistry I,02/25/2026,90 min,Tutoring Center
+WC-10060,900599356,caleb.sanders@students.example.edu,"Sanders, Caleb",MATH 1111,02/03/2026,30 min,Tutoring Center
+WC-10424,900844055,isaiah.gaines@students.example.edu,"Gaines, Isaiah",csc1301,12/01/2026,45 min,Tutoring Center
+WC-10672,900544200,jordan.washington@students.example.edu,"Washington, Jordan",math1111,09/13/2026,60,Online
+WC-10601,900791129,xavier.harris@students.example.edu,"Harris, Xavier",Engl 1101 - English Composition I,08/30/2026,45,online
+WC-10405,900782001,layla.gaines@students.example.edu,"Gaines, Layla",CHEM 1111,10/10/2026,30,Online
+WC-10505,900578995,nia.price@students.example.edu,"Price, Nia",MATH-1111,09/15/2026,30 min,In Person
+WC-10268,900630549,cameron.graham@students.example.edu,"Graham, Cameron",chem1111,04/16/2026,60 min,online
+WC-10035,,imani.tucker@students.example.edu,"Tucker, Imani",CHEM 1111,04/27/2026,30 min,In Person
+WC-10279,,kiara.mitchell@students.example.edu,"Mitchell, Kiara",ECON 2105,02/20/2026,30,Online
+WC-10130,900344129,elijah.bryant@students.example.edu,"Bryant, Elijah",BIOL 1107,03/10/2026,90,In Person
+WC-10571,900368690,darius.mitchell@students.example.edu,"Mitchell, Darius",Math 1113 - Precalculus,10/14/2026,45 min,Tutoring Center
+WC-10636,900-90-6079,malik.simmons@students.example.edu,"Simmons, Malik",BIOL 1107,10/16/2026,45,Online
+WC-10116,900551954,aaliyah.ellis@students.example.edu,"Ellis, Aaliyah",CHEM 1111,05/02/2026,45,Tutoring Center
+WC-10259,,xavier.harris@students.example.edu,"Harris, Xavier",biol1107,04/10/2026,60,Online
+WC-10069,900426660,elijah.reed@students.example.edu,"Reed, Elijah",MATH 1113,01/28/2026,60,Tutoring Center
+WC-10301,900835727,quincy.tucker@students.example.edu,"Tucker, Quincy",chem1111,02/18/2026,60 min,Online
+WC-10506,900-57-8995,nia.price@students.example.edu,"Price, Nia",MATH-1111,10/15/2026,45,In Person
+WC-10638,900906079,malik.simmons@students.example.edu,"Simmons, Malik",CHEM-1111,09/07/2026,30 min,Tutoring Center
+WC-10503,900507315,imani.hughes@students.example.edu,"Hughes, Imani",CHEM 1111,10/07/2026,30 min,online
+WC-10015,,maya.sanders@students.example.edu,"Sanders, Maya",math1111,03/15/2026,90,In Person
+WC-10315,,jada.graham@students.example.edu,"Graham, Jada",MATH 1111,03/06/2026,45 min,In Person
+WC-10458,  900813210 ,miles.gaines@students.example.edu,"Gaines, Miles",CHEM-1111,10/07/2026,90,In Person
+WC-10390,900758974,nia.bryant@students.example.edu,"Bryant, Nia",MATH 1113,10/10/2026,30 min,Tutoring Center
+WC-10439,900-77-3027,gabrielle.jenkins@students.example.edu,"Jenkins, Gabrielle",ENGL 1101,10/31/2026,30,Tutoring Center
+WC-10541,900250929,tiana.harris@students.example.edu,"Harris, Tiana",Chem 1111 - General Chemistry I,09/23/2026,90,Tutoring Center
+WC-10472,  900344129 ,elijah.bryant@students.example.edu,"Bryant, Elijah",MATH 1111,09/21/2026,60 min,Online
+WC-10670,900544200,jordan.washington@students.example.edu,"Washington, Jordan",MATH 1111,09/20/2026,60 min,Online
+WC-10625,900-54-3224,isaiah.wallace@students.example.edu,"Wallace, Isaiah",Chem 1111 - General Chemistry I,10/16/2026,90,In Person
+WC-10643,900906079,malik.simmons@students.example.edu,"Simmons, Malik",ECON 2105,10/26/2026,60 min,In Person
+WC-10013,900456645,maya.sanders@students.example.edu,"Sanders, Maya",MATH-1111,03/24/2026,60 min,Tutoring Center
+WC-10124,,elijah.bryant@students.example.edu,"Bryant, Elijah",BIOL 1107,02/24/2026,30 min,In Person
+WC-10417,900-78-2001,layla.gaines@students.example.edu,"Gaines, Layla",MATH 1113,11/24/2026,60 min,Tutoring Center
+WC-10139,,elijah.bryant@students.example.edu,"Bryant, Elijah",math1111,02/19/2026,60 min,online
+WC-10454,900-39-0073,destiny.bryant@students.example.edu,"Bryant, Destiny",Math 1113 - Precalculus,09/15/2026,60 min,Online
+WC-10531,900154670,jordan.graham@students.example.edu,"Graham, Jordan",BIOL 1107,09/23/2026,90,online
+WC-10066,900426660,elijah.reed@students.example.edu,"Reed, Elijah",MATH 1113,04/16/2026,45,Tutoring Center
+WC-10501,900507315,imani.hughes@students.example.edu,"Hughes, Imani",chem1111,09/11/2026,60 min,Online
+WC-10295,900906079,malik.simmons@students.example.edu,"Simmons, Malik",CHEM 1111,02/14/2026,90,In Person
+WC-10321,  900913502 ,jada.graham@students.example.edu,"Graham, Jada",CSC-1301,02/07/2026,30,online
+WC-10563,900-76-2802,nia.sanders@students.example.edu,"Sanders, Nia",ECON 2105,11/25/2026,60 min,In Person
+WC-10202,900-71-1478,terrence.tucker@students.example.edu,"Tucker, Terrence",math1113,04/19/2026,90 min,In Person
+WC-10448,900390073,destiny.bryant@students.example.edu,"Bryant, Destiny",CHEM 1111,11/16/2026,60 min,online
+WC-10566,900762802,nia.sanders@students.example.edu,"Sanders, Nia",MATH-1113,08/31/2026,60 min,In Person
+WC-10388,900758974,nia.bryant@students.example.edu,"Bryant, Nia",Math 1113 - Precalculus,09/15/2026,60 min,Online
+WC-10055,900782001,layla.gaines@students.example.edu,"Gaines, Layla",Math 1111 - College Algebra,03/19/2026,60 min,online
+WC-10044,900215601,caleb.patterson@students.example.edu,"Patterson, Caleb",BIOL 1107,03/01/2026,60,Tutoring Center
+WC-10034,900572417,maya.hayes@students.example.edu,"Hayes, Maya",BIOL 1107,03/01/2026,45,online
+WC-10581,900-82-0550,sasha.patterson@students.example.edu,"Patterson, Sasha",math1111,09/13/2026,60,In Person
+WC-10320,900913502,jada.graham@students.example.edu,"Graham, Jada",CSC 1301,03/29/2026,30,Online
+WC-10595,  900791129 ,xavier.harris@students.example.edu,"Harris, Xavier",BIOL 1107,10/02/2026,60 min,Tutoring Center
+WC-10063,900599356,caleb.sanders@students.example.edu,"Sanders, Caleb",Math 1111 - College Algebra,03/12/2026,60 min,Online
+WC-10433,,isaiah.gaines@students.example.edu,"Gaines, Isaiah",MATH 1113,10/25/2026,30,Online
+WC-10329,900506998,miles.mitchell@students.example.edu,"Mitchell, Miles",BIOL 1107,03/26/2026,60,Tutoring Center
+WC-10005,900-45-6645,maya.sanders@students.example.edu,"Sanders, Maya",chem1111,04/19/2026,45 min,Tutoring Center
+WC-10421,900426660,elijah.reed@students.example.edu,"Reed, Elijah",chem1111,11/14/2026,60 min,Tutoring Center
+WC-10107,900351128,caleb.jenkins@students.example.edu,"Jenkins, Caleb",math1113,04/09/2026,45 min,Online
+WC-10474,900278051,jordan.sanders@students.example.edu,"Sanders, Jordan",Econ 2105 - Principles of Macroeconomics,11/09/2026,30,Online
+WC-10416,900782001,layla.gaines@students.example.edu,"Gaines, Layla",BIOL 1107,11/16/2026,45 min,online
+WC-10020,900-66-2250,nia.jenkins@students.example.edu,"Jenkins, Nia",ENGL 1101,03/18/2026,60,Tutoring Center
+WC-10138,,elijah.bryant@students.example.edu,"Bryant, Elijah",MATH 1111,02/06/2026,60 min,online
+WC-10573,900368690,darius.mitchell@students.example.edu,"Mitchell, Darius",MATH 1113,08/30/2026,60,online
+WC-10330,900506998,miles.mitchell@students.example.edu,"Mitchell, Miles",BIOL 1107,04/02/2026,30,In Person
+WC-10513,900132453,maya.simmons@students.example.edu,"Simmons, Maya",MATH 1113,12/02/2026,60 min,online
+WC-10602,900630549,cameron.graham@students.example.edu,"Graham, Cameron",CHEM-1111,08/27/2026,60 min,online
+WC-10646,900835727,quincy.tucker@students.example.edu,"Tucker, Quincy",math1111,08/31/2026,45,online
+WC-10659,900913502,jada.graham@students.example.edu,"Graham, Jada",ENGL 1101,09/13/2026,90 min,Tutoring Center
+WC-10664,900-50-6998,miles.mitchell@students.example.edu,"Mitchell, Miles",Psyc 1101 - Introduction to Psychology,11/25/2026,30,online
+WC-10201,  900711478 ,terrence.tucker@students.example.edu,"Tucker, Terrence",Math 1113 - Precalculus,04/15/2026,90 min,Online
+WC-10560,900824987,darius.hayes@students.example.edu,"Hayes, Darius",chem1111,09/15/2026,45,Tutoring Center
+WC-10392,,nia.bryant@students.example.edu,"Bryant, Nia",ENGL 1101,10/23/2026,30,Online
+WC-10402,900-21-5601,caleb.patterson@students.example.edu,"Patterson, Caleb",psyc1101,09/15/2026,60,Online
+WC-10432,900-84-4055,isaiah.gaines@students.example.edu,"Gaines, Isaiah",MATH-1113,09/06/2026,30,Online
+WC-10061,900599356,caleb.sanders@students.example.edu,"Sanders, Caleb",math1111,03/09/2026,45 min,online
+WC-10080,900844055,isaiah.gaines@students.example.edu,"Gaines, Isaiah",BIOL 1107,02/11/2026,30 min,Tutoring Center
+WC-10240,900762802,nia.sanders@students.example.edu,"Sanders, Nia",CHEM-1111,01/22/2026,60,In Person
+WC-10246,900820550,sasha.patterson@students.example.edu,"Patterson, Sasha",MATH 1113,02/08/2026,45,online
+WC-10310,,malik.hayes@students.example.edu,"Hayes, Malik",chem1111,02/10/2026,30,Online
+WC-10409,900782001,layla.gaines@students.example.edu,"Gaines, Layla",Biol 1107 - Principles of Biology I,11/12/2026,60,In Person
+WC-10336,900544200,jordan.washington@students.example.edu,"Washington, Jordan",biol1107,03/28/2026,90,Online
+WC-10014,900-45-6645,maya.sanders@students.example.edu,"Sanders, Maya",Math 1111 - College Algebra,02/20/2026,60,online
+WC-10358,900662250,nia.jenkins@students.example.edu,"Jenkins, Nia",math1111,10/23/2026,60 min,Online
+WC-10423,  900844055 ,isaiah.gaines@students.example.edu,"Gaines, Isaiah",Csc 1301 - Principles of Computer Science I,09/11/2026,30,Online
+WC-10230,900455995,aaliyah.dixon@students.example.edu,"Dixon, Aaliyah",ENGL 1101,02/18/2026,30 min,Tutoring Center
+WC-10223,900250929,tiana.harris@students.example.edu,"Harris, Tiana",Econ 2105 - Principles of Macroeconomics,04/23/2026,30 min,Tutoring Center
+WC-10112,900390073,destiny.bryant@students.example.edu,"Bryant, Destiny",CHEM 1111,02/14/2026,30,In Person
+WC-10386,900-19-9439,imani.tucker@students.example.edu,"Tucker, Imani",Chem 1111 - General Chemistry I,11/06/2026,30 min,Online
+WC-10258,900-79-1129,xavier.harris@students.example.edu,"Harris, Xavier",BIOL 1107,03/01/2026,30,Tutoring Center
+WC-10678,900-83-7040,elijah.dixon@students.example.edu,"Dixon, Elijah",CHEM-1111,09/26/2026,90 min,online
+WC-10656,900913502,jada.graham@students.example.edu,"Graham, Jada",ENGL-1101,11/26/2026,30 min,Online
+WC-10002,900364515,layla.simmons@students.example.edu,"Simmons, Layla",CSC 1301,04/17/2026,60 min,Online
+WC-10579,,sasha.patterson@students.example.edu,"Patterson, Sasha",Math 1111 - College Algebra,09/27/2026,30,online
+WC-10051,,caleb.patterson@students.example.edu,"Patterson, Caleb",ECON 2105,04/25/2026,45 min,Tutoring Center
+WC-10675,900544200,jordan.washington@students.example.edu,"Washington, Jordan",chem1111,10/05/2026,60 min,online
+WC-10333,900-50-6998,miles.mitchell@students.example.edu,"Mitchell, Miles",MATH 1111,04/28/2026,45,Online
+WC-10599,900-79-1129,xavier.harris@students.example.edu,"Harris, Xavier",ENGL 1101,08/30/2026,90,In Person
+WC-10250,900820550,sasha.patterson@students.example.edu,"Patterson, Sasha",ECON-2105,03/28/2026,30 min,Online
+WC-10577,900820550,sasha.patterson@students.example.edu,"Patterson, Sasha",MATH 1111,09/26/2026,90 min,online
+WC-10605,900630549,cameron.graham@students.example.edu,"Graham, Cameron",CHEM-1111,09/21/2026,30,Online
+WC-10226,900716655,cameron.hayes@students.example.edu,"Hayes, Cameron",Math 1113 - Precalculus,02/05/2026,45 min,online
+WC-10277,,kiara.mitchell@students.example.edu,"Mitchell, Kiara",BIOL-1107,03/22/2026,60 min,Tutoring Center
+WC-10497,900488210,quincy.sanders@students.example.edu,"Sanders, Quincy",biol1107,09/12/2026,45,online
+WC-10426,  900844055 ,isaiah.gaines@students.example.edu,"Gaines, Isaiah",CSC 1301,09/03/2026,60 min,Online
+WC-10018,900322284,destiny.simmons@students.example.edu,"Simmons, Destiny",Biol 1107 - Principles of Biology I,04/22/2026,90 min,online
+WC-10666,900506998,miles.mitchell@students.example.edu,"Mitchell, Miles",PSYC 1101,12/06/2026,45 min,online
+WC-10662,900506998,miles.mitchell@students.example.edu,"Mitchell, Miles",PSYC-1101,11/14/2026,30 min,Tutoring Center
+WC-10382,900572417,maya.hayes@students.example.edu,"Hayes, Maya",CHEM-1111,10/10/2026,90,In Person
+WC-10552,900824987,darius.hayes@students.example.edu,"Hayes, Darius",MATH 1111,10/18/2026,30 min,Online
+WC-10516,  900711478 ,terrence.tucker@students.example.edu,"Tucker, Terrence",ECON-2105,10/11/2026,30,In Person
+WC-10460,900813210,miles.gaines@students.example.edu,"Gaines, Miles",MATH 1113,09/27/2026,30 min,Online
+WC-10550,900455995,aaliyah.dixon@students.example.edu,"Dixon, Aaliyah",MATH-1111,10/14/2026,30,Tutoring Center
+WC-10487,900245496,caleb.brooks@students.example.edu,"Brooks, Caleb",MATH 1113,10/04/2026,90 min,Online
+WC-10229,900455995,aaliyah.dixon@students.example.edu,"Dixon, Aaliyah",ENGL-1101,02/20/2026,30 min,Online
+WC-10667,900-50-6998,miles.mitchell@students.example.edu,"Mitchell, Miles",MATH 1111,09/12/2026,90,Tutoring Center
+WC-10481,900-17-6869,sasha.tucker@students.example.edu,"Tucker, Sasha",MATH 1111,12/02/2026,60 min,Tutoring Center
+WC-10431,900844055,isaiah.gaines@students.example.edu,"Gaines, Isaiah",MATH-1113,09/20/2026,30 min,Tutoring Center
+WC-10288,900-73-8323,terrence.bennett@students.example.edu,"Bennett, Terrence",ECON-2105,04/15/2026,30 min,Tutoring Center
+WC-10037,900758974,nia.bryant@students.example.edu,"Bryant, Nia",CSC-1301,04/25/2026,30 min,In Person
+WC-10479,  900783522 ,isaiah.sanders@students.example.edu,"Sanders, Isaiah",MATH 1111,10/26/2026,60,In Person
+WC-10575,900368690,darius.mitchell@students.example.edu,"Mitchell, Darius",MATH-1113,11/07/2026,30,Online
+WC-10222,900-25-0929,tiana.harris@students.example.edu,"Harris, Tiana",ECON 2105,02/23/2026,30,In Person
+WC-10570,900368690,darius.mitchell@students.example.edu,"Mitchell, Darius",Math 1113 - Precalculus,09/15/2026,60 min,Online
+WC-10203,  900711478 ,terrence.tucker@students.example.edu,"Tucker, Terrence",MATH 1113,02/06/2026,30,online
+WC-10363,  900662250 ,nia.jenkins@students.example.edu,"Jenkins, Nia",CSC 1301,10/01/2026,30,online
+WC-10294,900906079,malik.simmons@students.example.edu,"Simmons, Malik",MATH-1111,03/18/2026,60 min,In Person
+WC-10056,900782001,layla.gaines@students.example.edu,"Gaines, Layla",ENGL 1101,01/25/2026,60,Tutoring Center
+WC-10555,900824987,darius.hayes@students.example.edu,"Hayes, Darius",CHEM 1111,10/15/2026,30,online
+WC-10369,900662250,nia.jenkins@students.example.edu,"Jenkins, Nia",PSYC 1101,09/27/2026,60,Tutoring Center
+WC-10028,900572417,maya.hayes@students.example.edu,"Hayes, Maya",Econ 2105 - Principles of Macroeconomics,04/17/2026,45,In Person
+WC-10019,900322284,destiny.simmons@students.example.edu,"Simmons, Destiny",BIOL 1107,03/26/2026,60 min,Online
+WC-10484,900918533,caleb.dixon@students.example.edu,"Dixon, Caleb",math1113,09/06/2026,30 min,In Person
+WC-10611,900236291,kiara.mitchell@students.example.edu,"Mitchell, Kiara",CHEM-1111,09/13/2026,30 min,Online
+WC-10480,900783522,isaiah.sanders@students.example.edu,"Sanders, Isaiah",Math 1111 - College Algebra,11/26/2026,30 min,online
+WC-10243,900762802,nia.sanders@students.example.edu,"Sanders, Nia",BIOL-1107,04/13/2026,60,In Person
+WC-10227,900716655,cameron.hayes@students.example.edu,"Hayes, Cameron",math1113,01/24/2026,45,Tutoring Center
+WC-10085,900844055,isaiah.gaines@students.example.edu,"Gaines, Isaiah",PSYC 1101,04/10/2026,60 min,In Person
+WC-10514,  900711478 ,terrence.tucker@students.example.edu,"Tucker, Terrence",Econ 2105 - Principles of Macroeconomics,12/03/2026,45,online
+WC-10092,900773027,gabrielle.jenkins@students.example.edu,"Jenkins, Gabrielle",Engl 1101 - English Composition I,01/23/2026,45,online
+WC-10515,900711478,terrence.tucker@students.example.edu,"Tucker, Terrence",Econ 2105 - Principles of Macroeconomics,11/01/2026,30,Online
+WC-10558,900824987,darius.hayes@students.example.edu,"Hayes, Darius",chem1111,09/10/2026,30 min,In Person
+WC-10412,900782001,layla.gaines@students.example.edu,"Gaines, Layla",Biol 1107 - Principles of Biology I,09/14/2026,90 min,In Person
+WC-10297,900906079,malik.simmons@students.example.edu,"Simmons, Malik",ECON 2105,02/02/2026,60,online
+WC-10255,900791129,xavier.harris@students.example.edu,"Harris, Xavier",Econ 2105 - Principles of Macroeconomics,04/25/2026,30 min,In Person
+WC-10155,900176869,sasha.tucker@students.example.edu,"Tucker, Sasha",Chem 1111 - General Chemistry I,04/07/2026,60,online
+WC-10349,900-45-6645,maya.sanders@students.example.edu,"Sanders, Maya",Math 1111 - College Algebra,11/29/2026,60,Tutoring Center
+WC-10025,  900662250 ,nia.jenkins@students.example.edu,"Jenkins, Nia",MATH 1111,03/13/2026,30,Online
+WC-10637,900906079,malik.simmons@students.example.edu,"Simmons, Malik",BIOL 1107,09/16/2026,60,online
+WC-10278,  900236291 ,kiara.mitchell@students.example.edu,"Mitchell, Kiara",ECON 2105,04/09/2026,30 min,In Person
+WC-10312,900526105,malik.hayes@students.example.edu,"Hayes, Malik",CHEM 1111,03/28/2026,30 min,online
+WC-10580,900-82-0550,sasha.patterson@students.example.edu,"Patterson, Sasha",math1111,12/04/2026,60 min,Tutoring Center
+WC-10298,900-83-5727,quincy.tucker@students.example.edu,"Tucker, Quincy",MATH 1111,02/19/2026,45,Online
+WC-10576,900368690,darius.mitchell@students.example.edu,"Mitchell, Darius",Chem 1111 - General Chemistry I,12/01/2026,30,Tutoring Center
+WC-10422,  900426660 ,elijah.reed@students.example.edu,"Reed, Elijah",math1111,10/06/2026,60,Tutoring Center
+WC-10373,900-57-2417,maya.hayes@students.example.edu,"Hayes, Maya",math1113,11/14/2026,30,Tutoring Center
+WC-10347,900456645,maya.sanders@students.example.edu,"Sanders, Maya",chem1111,11/29/2026,30 min,online
+WC-10440,900773027,gabrielle.jenkins@students.example.edu,"Jenkins, Gabrielle",engl1101,11/01/2026,90 min,Tutoring Center
+WC-10657,900913502,jada.graham@students.example.edu,"Graham, Jada",ENGL 1101,09/09/2026,60 min,online
+WC-10101,900351128,caleb.jenkins@students.example.edu,"Jenkins, Caleb",csc1301,04/20/2026,45,Online
+WC-10299,900835727,quincy.tucker@students.example.edu,"Tucker, Quincy",Chem 1111 - General Chemistry I,01/26/2026,45 min,Tutoring Center
+WC-10328,900506998,miles.mitchell@students.example.edu,"Mitchell, Miles",CSC 1301,04/07/2026,30 min,online
+WC-10508,900578995,nia.price@students.example.edu,"Price, Nia",Math 1113 - Precalculus,10/17/2026,60,online
+WC-10385,900199439,imani.tucker@students.example.edu,"Tucker, Imani",CHEM 1111,10/05/2026,30 min,online
+WC-10212,900711478,terrence.tucker@students.example.edu,"Tucker, Terrence",econ2105,03/07/2026,90 min,In Person
+WC-10073,900426660,elijah.reed@students.example.edu,"Reed, Elijah",MATH-1113,03/21/2026,60,online
+WC-10207,900-71-1478,terrence.tucker@students.example.edu,"Tucker, Terrence",math1111,03/24/2026,90,Online
+WC-10090,900773027,gabrielle.jenkins@students.example.edu,"Jenkins, Gabrielle",CHEM 1111,04/17/2026,60,Tutoring Center
+WC-10568,,darius.mitchell@students.example.edu,"Mitchell, Darius",math1113,09/24/2026,30 min,Online
+WC-10270,900630549,cameron.graham@students.example.edu,"Graham, Cameron",CHEM-1111,01/22/2026,60,Online
+WC-10196,900132453,maya.simmons@students.example.edu,"Simmons, Maya",CSC-1301,02/20/2026,45,Online
+WC-10319,900-91-3502,jada.graham@students.example.edu,"Graham, Jada",CSC-1301,02/13/2026,45,In Person
+WC-10317,900913502,jada.graham@students.example.edu,"Graham, Jada",csc1301,04/18/2026,60 min,Online
+WC-10344,900456645,maya.sanders@students.example.edu,"Sanders, Maya",CHEM-1111,11/20/2026,45,In Person
+WC-10438,900773027,gabrielle.jenkins@students.example.edu,"Jenkins, Gabrielle",Engl 1101 - English Composition I,10/02/2026,30,Online
+WC-10686,900837040,elijah.dixon@students.example.edu,"Dixon, Elijah",MATH 1111,10/18/2026,60,Tutoring Center
+WC-10084,900844055,isaiah.gaines@students.example.edu,"Gaines, Isaiah",PSYC-1101,05/03/2026,60 min,Online
+WC-10292,900906079,malik.simmons@students.example.edu,"Simmons, Malik",MATH-1111,03/07/2026,30 min,Online
+WC-10614,900236291,kiara.mitchell@students.example.edu,"Mitchell, Kiara",BIOL 1107,10/22/2026,45,Online
+WC-10324,,jada.graham@students.example.edu,"Graham, Jada",chem1111,01/27/2026,30,Online
+WC-10006,900456645,maya.sanders@students.example.edu,"Sanders, Maya",CHEM 1111,02/12/2026,30,online
+WC-10167,900245496,caleb.brooks@students.example.edu,"Brooks, Caleb",BIOL 1107,03/08/2026,45 min,Tutoring Center
+WC-10189,900-13-2453,maya.simmons@students.example.edu,"Simmons, Maya",BIOL 1107,02/10/2026,60 min,Online
+WC-10151,,isaiah.sanders@students.example.edu,"Sanders, Isaiah",ECON 2105,01/27/2026,30,In Person
+WC-10490,  900245496 ,caleb.brooks@students.example.edu,"Brooks, Caleb",CHEM-1111,11/02/2026,30 min,online
+WC-10430,,isaiah.gaines@students.example.edu,"Gaines, Isaiah",math1113,09/09/2026,60 min,Online
+WC-10504,  900578995 ,nia.price@students.example.edu,"Price, Nia",Math 1111 - College Algebra,11/24/2026,45 min,Online
+WC-10608,900630549,cameron.graham@students.example.edu,"Graham, Cameron",CHEM-1111,11/23/2026,45,online
+WC-10220,900-25-0929,tiana.harris@students.example.edu,"Harris, Tiana",MATH 1113,04/01/2026,90,online
+WC-10476,900783522,isaiah.sanders@students.example.edu,"Sanders, Isaiah",BIOL-1107,11/21/2026,90,Tutoring Center
+WC-10228,900716655,cameron.hayes@students.example.edu,"Hayes, Cameron",CHEM 1111,04/04/2026,90,Online
+WC-10359,  900662250 ,nia.jenkins@students.example.edu,"Jenkins, Nia",Math 1111 - College Algebra,10/18/2026,30,Online
+WC-10009,  900456645 ,maya.sanders@students.example.edu,"Sanders, Maya",MATH 1111,03/02/2026,45 min,online
+WC-10495,  900488210 ,quincy.sanders@students.example.edu,"Sanders, Quincy",BIOL 1107,11/26/2026,60,In Person
+WC-10394,,nia.bryant@students.example.edu,"Bryant, Nia",engl1101,11/10/2026,45 min,In Person
+WC-10391,900758974,nia.bryant@students.example.edu,"Bryant, Nia",engl1101,09/13/2026,30 min,Online
+WC-10339,900-54-4200,jordan.washington@students.example.edu,"Washington, Jordan",biol1107,02/17/2026,45,Online
+WC-10687,900837040,elijah.dixon@students.example.edu,"Dixon, Elijah",Math 1111 - College Algebra,10/20/2026,30 min,Online
+WC-10280,900236291,kiara.mitchell@students.example.edu,"Mitchell, Kiara",econ2105,04/20/2026,30 min,Online
+WC-10049,900215601,caleb.patterson@students.example.edu,"Patterson, Caleb",ECON-2105,03/05/2026,60,In Person
+WC-10162,900245496,caleb.brooks@students.example.edu,"Brooks, Caleb",CHEM 1111,04/09/2026,30,In Person
+WC-10535,900-11-8394,malik.hughes@students.example.edu,"Hughes, Malik",Math 1113 - Precalculus,08/27/2026,60,In Person
+WC-10352,900322284,destiny.simmons@students.example.edu,"Simmons, Destiny",CSC-1301,10/01/2026,90,online
+WC-10065,900599356,caleb.sanders@students.example.edu,"Sanders, Caleb",CHEM 1111,03/21/2026,90 min,Online
+WC-10632,900543224,isaiah.wallace@students.example.edu,"Wallace, Isaiah",CHEM 1111,11/30/2026,30 min,In Person
+WC-10437,900773027,gabrielle.jenkins@students.example.edu,"Jenkins, Gabrielle",ENGL-1101,10/15/2026,60,online
+WC-10117,900-55-1954,aaliyah.ellis@students.example.edu,"Ellis, Aaliyah",Chem 1111 - General Chemistry I,04/19/2026,90,In Person
+WC-10011,900456645,maya.sanders@students.example.edu,"Sanders, Maya",Math 1111 - College Algebra,02/08/2026,90,Tutoring Center
+WC-10427,900844055,isaiah.gaines@students.example.edu,"Gaines, Isaiah",Csc 1301 - Principles of Computer Science I,08/31/2026,60 min,Online
+WC-10331,,miles.mitchell@students.example.edu,"Mitchell, Miles",BIOL 1107,03/19/2026,45 min,Tutoring Center
+WC-10617,900738323,terrence.bennett@students.example.edu,"Bennett, Terrence",MATH 1111,09/13/2026,60 min,In Person
+WC-10648,  900913502 ,jada.graham@students.example.edu,"Graham, Jada",BIOL 1107,11/26/2026,30 min,Tutoring Center
+WC-10170,900488210,quincy.sanders@students.example.edu,"Sanders, Quincy",math1111,02/23/2026,30,online
+WC-10554,900824987,darius.hayes@students.example.edu,"Hayes, Darius",chem1111,09/13/2026,30 min,Tutoring Center
+WC-10114,,destiny.bryant@students.example.edu,"Bryant, Destiny",CHEM-1111,02/14/2026,30 min,online
+WC-10539,,tiana.harris@students.example.edu,"Harris, Tiana",CSC-1301,11/21/2026,60 min,Tutoring Center
+WC-10161,900245496,caleb.brooks@students.example.edu,"Brooks, Caleb",Math 1111 - College Algebra,04/12/2026,30 min,In Person
+WC-10444,900773027,gabrielle.jenkins@students.example.edu,"Jenkins, Gabrielle",Psyc 1101 - Introduction to Psychology,09/17/2026,30 min,In Person
+WC-10544,900716655,cameron.hayes@students.example.edu,"Hayes, Cameron",MATH-1113,10/04/2026,45 min,online
+WC-10456,900551954,aaliyah.ellis@students.example.edu,"Ellis, Aaliyah",Chem 1111 - General Chemistry I,11/18/2026,60,Online
+WC-10463,900813210,miles.gaines@students.example.edu,"Gaines, Miles",Csc 1301 - Principles of Computer Science I,09/01/2026,30,Online
+WC-10652,900913502,jada.graham@students.example.edu,"Graham, Jada",biol1107,11/14/2026,30 min,Online
+WC-10070,900-42-6660,elijah.reed@students.example.edu,"Reed, Elijah",MATH-1113,03/13/2026,60,In Person
+WC-10615,900-23-6291,kiara.mitchell@students.example.edu,"Mitchell, Kiara",BIOL-1107,10/28/2026,30,In Person
+WC-10366,900662250,nia.jenkins@students.example.edu,"Jenkins, Nia",PSYC 1101,09/17/2026,60,Online
+WC-10561,900824987,darius.hayes@students.example.edu,"Hayes, Darius",CHEM 1111,09/14/2026,90,Online
+WC-10364,,nia.jenkins@students.example.edu,"Jenkins, Nia",Csc 1301 - Principles of Computer Science I,10/12/2026,30 min,online
+WC-10370,  900662250 ,nia.jenkins@students.example.edu,"Jenkins, Nia",PSYC-1101,11/03/2026,90,Tutoring Center
+WC-10302,900835727,quincy.tucker@students.example.edu,"Tucker, Quincy",CHEM-1111,02/06/2026,45,Online
+WC-10160,900-24-5496,caleb.brooks@students.example.edu,"Brooks, Caleb",MATH 1111,02/27/2026,45,Online
+WC-10613,900236291,kiara.mitchell@students.example.edu,"Mitchell, Kiara",Econ 2105 - Principles of Macroeconomics,10/06/2026,90 min,In Person
+WC-10169,900488210,quincy.sanders@students.example.edu,"Sanders, Quincy",math1111,03/12/2026,30,Tutoring Center
+WC-10649,900913502,jada.graham@students.example.edu,"Graham, Jada",biol1107,09/14/2026,45,Tutoring Center
+WC-10604,900630549,cameron.graham@students.example.edu,"Graham, Cameron",Chem 1111 - General Chemistry I,09/03/2026,30 min,Tutoring Center
+WC-10660,900913502,jada.graham@students.example.edu,"Graham, Jada",Engl 1101 - English Composition I,10/02/2026,30 min,Online
+WC-10110,900164719,jada.harris@students.example.edu,"Harris, Jada",CHEM 1111,04/11/2026,60 min,Tutoring Center
+WC-10081,900844055,isaiah.gaines@students.example.edu,"Gaines, Isaiah",BIOL 1107,04/10/2026,60,In Person
+WC-10242,900-76-2802,nia.sanders@students.example.edu,"Sanders, Nia",Biol 1107 - Principles of Biology I,02/06/2026,60,Tutoring Center
+WC-10680,900837040,elijah.dixon@students.example.edu,"Dixon, Elijah",CHEM 1111,10/21/2026,30 min,online
+WC-10499,900507315,imani.hughes@students.example.edu,"Hughes, Imani",CHEM-1111,09/01/2026,45 min,online
+WC-10188,900132453,maya.simmons@students.example.edu,"Simmons, Maya",BIOL 1107,02/23/2026,30 min,Online
+WC-10540,900250929,tiana.harris@students.example.edu,"Harris, Tiana",Csc 1301 - Principles of Computer Science I,09/09/2026,90 min,online
+WC-10527,900-71-1478,terrence.tucker@students.example.edu,"Tucker, Terrence",CHEM 1111,10/28/2026,60,In Person
+WC-10102,900351128,caleb.jenkins@students.example.edu,"Jenkins, Caleb",math1113,03/12/2026,90 min,In Person
+WC-10163,900245496,caleb.brooks@students.example.edu,"Brooks, Caleb",CHEM-1111,02/21/2026,30 min,Online
+WC-10677,,elijah.dixon@students.example.edu,"Dixon, Elijah",CHEM 1111,09/21/2026,90,Tutoring Center
+WC-10262,,xavier.harris@students.example.edu,"Harris, Xavier",Biol 1107 - Principles of Biology I,03/31/2026,90 min,Tutoring Center
+WC-10469,900344129,elijah.bryant@students.example.edu,"Bryant, Elijah",MATH-1113,09/02/2026,60,In Person
+WC-10374,900572417,maya.hayes@students.example.edu,"Hayes, Maya",MATH-1113,09/02/2026,30 min,In Person
+WC-10272,900630549,cameron.graham@students.example.edu,"Graham, Cameron",CHEM 1111,02/19/2026,60,In Person
+WC-10387,900199439,imani.tucker@students.example.edu,"Tucker, Imani",chem1111,08/31/2026,90 min,Tutoring Center
+WC-10684,900837040,elijah.dixon@students.example.edu,"Dixon, Elijah",MATH 1113,09/01/2026,45,Online
+WC-10257,900791129,xavier.harris@students.example.edu,"Harris, Xavier",Biol 1107 - Principles of Biology I,04/17/2026,60,Online
+WC-10384,  900199439 ,imani.tucker@students.example.edu,"Tucker, Imani",CHEM 1111,09/05/2026,45 min,online
+WC-10502,900507315,imani.hughes@students.example.edu,"Hughes, Imani",chem1111,09/06/2026,30,online
+WC-10449,900390073,destiny.bryant@students.example.edu,"Bryant, Destiny",CHEM 1111,09/09/2026,30,online
+WC-10441,900773027,gabrielle.jenkins@students.example.edu,"Jenkins, Gabrielle",ENGL 1101,11/12/2026,30 min,Tutoring Center
+WC-10062,900599356,caleb.sanders@students.example.edu,"Sanders, Caleb",MATH 1111,01/31/2026,30 min,online
+WC-10616,,kiara.mitchell@students.example.edu,"Mitchell, Kiara",biol1107,09/22/2026,60 min,online
+WC-10098,,caleb.jenkins@students.example.edu,"Jenkins, Caleb",CSC-1301,04/13/2026,45 min,In Person
+WC-10165,900-24-5496,caleb.brooks@students.example.edu,"Brooks, Caleb",BIOL 1107,03/06/2026,60 min,online
+WC-10467,900-34-4129,elijah.bryant@students.example.edu,"Bryant, Elijah",MATH-1113,10/22/2026,45,In Person
+WC-10181,900578995,nia.price@students.example.edu,"Price, Nia",CHEM-1111,04/26/2026,90 min,Tutoring Center
+WC-10154,900176869,sasha.tucker@students.example.edu,"Tucker, Sasha",ECON 2105,03/22/2026,60 min,Online
+WC-10043,900215601,caleb.patterson@students.example.edu,"Patterson, Caleb",Biol 1107 - Principles of Biology I,02/26/2026,90,online
+WC-10592,900820550,sasha.patterson@students.example.edu,"Patterson, Sasha",MATH-1113,11/17/2026,45 min,Tutoring Center
+WC-10475,  900278051 ,jordan.sanders@students.example.edu,"Sanders, Jordan",chem1111,10/09/2026,90 min,In Person
+WC-10121,900813210,miles.gaines@students.example.edu,"Gaines, Miles",CHEM-1111,04/03/2026,60 min,Online
+WC-10327,900-50-6998,miles.mitchell@students.example.edu,"Mitchell, Miles",Csc 1301 - Principles of Computer Science I,04/19/2026,30 min,Tutoring Center
+WC-10128,900344129,elijah.bryant@students.example.edu,"Bryant, Elijah",BIOL-1107,02/28/2026,30,Tutoring Center
+WC-10462,900-81-3210,miles.gaines@students.example.edu,"Gaines, Miles",Csc 1301 - Principles of Computer Science I,10/26/2026,60,online
+WC-10542,900716655,cameron.hayes@students.example.edu,"Hayes, Cameron",math1113,11/15/2026,60,Tutoring Center
+WC-10519,900711478,terrence.tucker@students.example.edu,"Tucker, Terrence",econ2105,11/20/2026,60 min,Online
+WC-10498,900-48-8210,quincy.sanders@students.example.edu,"Sanders, Quincy",BIOL-1107,11/26/2026,90 min,Online
+WC-10526,900711478,terrence.tucker@students.example.edu,"Tucker, Terrence",PSYC 1101,10/14/2026,60,In Person
+WC-10562,900762802,nia.sanders@students.example.edu,"Sanders, Nia",econ2105,09/23/2026,45,online
+WC-10239,900824987,darius.hayes@students.example.edu,"Hayes, Darius",econ2105,04/23/2026,60,Tutoring Center
+WC-10191,900132453,maya.simmons@students.example.edu,"Simmons, Maya",CSC 1301,04/30/2026,60,Tutoring Center
+WC-10099,900351128,caleb.jenkins@students.example.edu,"Jenkins, Caleb",Csc 1301 - Principles of Computer Science I,02/22/2026,30,In Person
+WC-10276,900-23-6291,kiara.mitchell@students.example.edu,"Mitchell, Kiara",CSC-1301,02/09/2026,60,Online
+WC-10206,  900711478 ,terrence.tucker@students.example.edu,"Tucker, Terrence",MATH-1111,04/02/2026,45,online
+WC-10153,900176869,sasha.tucker@students.example.edu,"Tucker, Sasha",econ2105,03/23/2026,90 min,Online
+WC-10313,900-52-6105,malik.hayes@students.example.edu,"Hayes, Malik",chem1111,02/20/2026,30,In Person
+WC-10004,900456645,maya.sanders@students.example.edu,"Sanders, Maya",Chem 1111 - General Chemistry I,04/22/2026,45,Tutoring Center
+WC-10046,900215601,caleb.patterson@students.example.edu,"Patterson, Caleb",engl1101,02/05/2026,60 min,Online
+WC-10281,900-73-8323,terrence.bennett@students.example.edu,"Bennett, Terrence",CSC 1301,04/26/2026,30 min,online
+WC-10293,900906079,malik.simmons@students.example.edu,"Simmons, Malik",Math 1111 - College Algebra,04/18/2026,90,online
+WC-10578,900820550,sasha.patterson@students.example.edu,"Patterson, Sasha",MATH 1111,12/05/2026,45 min,Online
+WC-10311,900526105,malik.hayes@students.example.edu,"Hayes, Malik",CHEM 1111,03/03/2026,60,Tutoring Center
+WC-10634,  900906079 ,malik.simmons@students.example.edu,"Simmons, Malik",Biol 1107 - Principles of Biology I,10/30/2026,30 min,online
+WC-10546,,cameron.hayes@students.example.edu,"Hayes, Cameron",MATH 1113,11/16/2026,30 min,Tutoring Center
+WC-10077,900844055,isaiah.gaines@students.example.edu,"Gaines, Isaiah",BIOL-1107,04/14/2026,60,online
+WC-10275,900236291,kiara.mitchell@students.example.edu,"Mitchell, Kiara",CSC 1301,03/07/2026,30 min,In Person
+WC-10180,900578995,nia.price@students.example.edu,"Price, Nia",CHEM-1111,04/11/2026,60,Tutoring Center
+WC-10650,900-91-3502,jada.graham@students.example.edu,"Graham, Jada",biol1107,11/07/2026,30,In Person
+WC-10400,900215601,caleb.patterson@students.example.edu,"Patterson, Caleb",PSYC 1101,08/30/2026,60 min,In Person
+WC-10198,900132453,maya.simmons@students.example.edu,"Simmons, Maya",CSC 1301,02/24/2026,60,online
+WC-10627,900543224,isaiah.wallace@students.example.edu,"Wallace, Isaiah",CHEM-1111,10/26/2026,45,In Person
+WC-10620,  900738323 ,terrence.bennett@students.example.edu,"Bennett, Terrence",math1113,11/08/2026,60 min,Online
+WC-10368,900662250,nia.jenkins@students.example.edu,"Jenkins, Nia",Psyc 1101 - Introduction to Psychology,11/08/2026,30,Online
+WC-10522,900711478,terrence.tucker@students.example.edu,"Tucker, Terrence",Psyc 1101 - Introduction to Psychology,09/22/2026,45,Tutoring Center
+WC-10628,,isaiah.wallace@students.example.edu,"Wallace, Isaiah",Chem 1111 - General Chemistry I,09/08/2026,30,Online
+WC-10296,,malik.simmons@students.example.edu,"Simmons, Malik",Chem 1111 - General Chemistry I,04/18/2026,60,Tutoring Center
+WC-10520,900-71-1478,terrence.tucker@students.example.edu,"Tucker, Terrence",Econ 2105 - Principles of Macroeconomics,09/08/2026,45 min,Online
+WC-10397,,nia.bryant@students.example.edu,"Bryant, Nia",Engl 1101 - English Composition I,12/01/2026,60,Tutoring Center
+WC-10446,900351128,caleb.jenkins@students.example.edu,"Jenkins, Caleb",MATH 1111,09/06/2026,30 min,In Person
+WC-10360,  900662250 ,nia.jenkins@students.example.edu,"Jenkins, Nia",MATH-1111,10/17/2026,30 min,Online
+WC-10466,  900813210 ,miles.gaines@students.example.edu,"Gaines, Miles",CSC 1301,09/21/2026,60,online
+WC-10067,900-42-6660,elijah.reed@students.example.edu,"Reed, Elijah",math1113,01/23/2026,90 min,Online
+WC-10377,900572417,maya.hayes@students.example.edu,"Hayes, Maya",CHEM 1111,10/15/2026,30,Online
+WC-10273,900630549,cameron.graham@students.example.edu,"Graham, Cameron",CHEM-1111,04/06/2026,60,Tutoring Center
+WC-10308,900526105,malik.hayes@students.example.edu,"Hayes, Malik",Chem 1111 - General Chemistry I,02/08/2026,30,Online
+WC-10334,900544200,jordan.washington@students.example.edu,"Washington, Jordan",csc1301,05/03/2026,45,In Person
+WC-10603,,cameron.graham@students.example.edu,"Graham, Cameron",CHEM 1111,11/02/2026,30 min,Tutoring Center
+WC-10309,,malik.hayes@students.example.edu,"Hayes, Malik",CHEM 1111,03/20/2026,60 min,online
+WC-10291,900738323,terrence.bennett@students.example.edu,"Bennett, Terrence",Econ 2105 - Principles of Macroeconomics,02/16/2026,30,online
+WC-10528,900711478,terrence.tucker@students.example.edu,"Tucker, Terrence",CSC 1301,11/09/2026,60,Online
+WC-10343,900837040,elijah.dixon@students.example.edu,"Dixon, Elijah",BIOL 1107,04/08/2026,60 min,Online
+WC-10010,900456645,maya.sanders@students.example.edu,"Sanders, Maya",MATH 1111,04/22/2026,30,Tutoring Center
+WC-10233,900824987,darius.hayes@students.example.edu,"Hayes, Darius",CHEM 1111,04/21/2026,90 min,online
+WC-10036,  900758974 ,nia.bryant@students.example.edu,"Bryant, Nia",Econ 2105 - Principles of Macroeconomics,03/08/2026,30 min,In Person
+WC-10565,900762802,nia.sanders@students.example.edu,"Sanders, Nia",MATH-1113,10/22/2026,60 min,Tutoring Center
+WC-10621,900-73-8323,terrence.bennett@students.example.edu,"Bennett, Terrence",MATH-1113,12/05/2026,90 min,online
+WC-10141,  900278051 ,jordan.sanders@students.example.edu,"Sanders, Jordan",MATH-1113,04/16/2026,45,Tutoring Center
+WC-10665,900506998,miles.mitchell@students.example.edu,"Mitchell, Miles",PSYC 1101,10/29/2026,30,Tutoring Center
+WC-10194,900132453,maya.simmons@students.example.edu,"Simmons, Maya",CSC 1301,04/03/2026,60,Tutoring Center
+WC-10494,900-48-8210,quincy.sanders@students.example.edu,"Sanders, Quincy",Biol 1107 - Principles of Biology I,11/13/2026,45,In Person
+WC-10001,  900364515 ,layla.simmons@students.example.edu,"Simmons, Layla",Csc 1301 - Principles of Computer Science I,02/23/2026,30,Online
+WC-10353,900322284,destiny.simmons@students.example.edu,"Simmons, Destiny",CSC 1301,09/29/2026,60,Online
+WC-10089,900844055,isaiah.gaines@students.example.edu,"Gaines, Isaiah",MATH 1113,03/19/2026,60 min,Online
+WC-10335,900544200,jordan.washington@students.example.edu,"Washington, Jordan",ECON 2105,02/04/2026,30,online
+WC-10683,900837040,elijah.dixon@students.example.edu,"Dixon, Elijah",CHEM 1111,11/11/2026,30 min,Online
+WC-10008,900456645,maya.sanders@students.example.edu,"Sanders, Maya",MATH 1111,04/19/2026,90 min,Tutoring Center
+WC-10219,900-25-0929,tiana.harris@students.example.edu,"Harris, Tiana",Math 1113 - Precalculus,01/28/2026,60,Tutoring Center
+WC-10551,900824987,darius.hayes@students.example.edu,"Hayes, Darius",Math 1111 - College Algebra,09/01/2026,30,online
+WC-10434,900844055,isaiah.gaines@students.example.edu,"Gaines, Isaiah",math1113,09/16/2026,60,Online
+WC-10048,900215601,caleb.patterson@students.example.edu,"Patterson, Caleb",ENGL-1101,02/13/2026,45,Tutoring Center
+WC-10395,900-75-8974,nia.bryant@students.example.edu,"Bryant, Nia",ENGL 1101,09/15/2026,30 min,Tutoring Center
+WC-10404,  900782001 ,layla.gaines@students.example.edu,"Gaines, Layla",CHEM 1111,11/13/2026,45,In Person
+WC-10436,900844055,isaiah.gaines@students.example.edu,"Gaines, Isaiah",MATH 1113,10/12/2026,60,In Person
+WC-10478,,isaiah.sanders@students.example.edu,"Sanders, Isaiah",CHEM-1111,09/23/2026,90 min,online
+WC-10072,  900426660 ,elijah.reed@students.example.edu,"Reed, Elijah",math1113,01/30/2026,45,Online
+WC-10379,900572417,maya.hayes@students.example.edu,"Hayes, Maya",CHEM 1111,09/08/2026,30,Online
+WC-10197,900132453,maya.simmons@students.example.edu,"Simmons, Maya",CSC 1301,03/04/2026,30,online
+WC-10074,900844055,isaiah.gaines@students.example.edu,"Gaines, Isaiah",Engl 1101 - English Composition I,04/29/2026,30,Tutoring Center
+WC-10597,900791129,xavier.harris@students.example.edu,"Harris, Xavier",MATH-1111,11/18/2026,90 min,Tutoring Center
+WC-10590,900820550,sasha.patterson@students.example.edu,"Patterson, Sasha",MATH 1113,11/24/2026,60,online
+WC-10486,900918533,caleb.dixon@students.example.edu,"Dixon, Caleb",Csc 1301 - Principles of Computer Science I,11/22/2026,30,In Person
+WC-10082,900844055,isaiah.gaines@students.example.edu,"Gaines, Isaiah",BIOL-1107,04/17/2026,45 min,Tutoring Center
+WC-10413,900-78-2001,layla.gaines@students.example.edu,"Gaines, Layla",biol1107,11/13/2026,60 min,Online
+WC-10557,900-82-4987,darius.hayes@students.example.edu,"Hayes, Darius",Chem 1111 - General Chemistry I,10/19/2026,90 min,Online
+WC-10120,  900813210 ,miles.gaines@students.example.edu,"Gaines, Miles",Math 1111 - College Algebra,04/21/2026,60 min,Online
+WC-10631,900543224,isaiah.wallace@students.example.edu,"Wallace, Isaiah",Chem 1111 - General Chemistry I,09/21/2026,60,In Person
+WC-10126,900344129,elijah.bryant@students.example.edu,"Bryant, Elijah",Biol 1107 - Principles of Biology I,03/21/2026,30,In Person
+WC-10419,900782001,layla.gaines@students.example.edu,"Gaines, Layla",Engl 1101 - English Composition I,08/27/2026,45,online
+WC-10647,900526105,malik.hayes@students.example.edu,"Hayes, Malik",chem1111,10/14/2026,45,online
+WC-10642,  900906079 ,malik.simmons@students.example.edu,"Simmons, Malik",CHEM-1111,09/30/2026,45 min,Online
+WC-10342,900837040,elijah.dixon@students.example.edu,"Dixon, Elijah",CSC-1301,01/25/2026,60,In Person
+WC-10104,900351128,caleb.jenkins@students.example.edu,"Jenkins, Caleb",Math 1113 - Precalculus,02/03/2026,30,online
+WC-10442,900773027,gabrielle.jenkins@students.example.edu,"Jenkins, Gabrielle",CHEM 1111,11/10/2026,30 min,In Person
+WC-10217,900154670,jordan.graham@students.example.edu,"Graham, Jordan",Math 1113 - Precalculus,04/17/2026,90,Tutoring Center
+WC-10450,900390073,destiny.bryant@students.example.edu,"Bryant, Destiny",CHEM 1111,10/13/2026,30 min,In Person
+WC-10137,900344129,elijah.bryant@students.example.edu,"Bryant, Elijah",MATH 1111,03/14/2026,60 min,In Person
+WC-10023,  900662250 ,nia.jenkins@students.example.edu,"Jenkins, Nia",CHEM-1111,04/30/2026,60 min,Tutoring Center
+WC-10216,900154670,jordan.graham@students.example.edu,"Graham, Jordan",MATH 1113,03/03/2026,60,Tutoring Center
+WC-10461,900813210,miles.gaines@students.example.edu,"Gaines, Miles",MATH 1113,09/25/2026,30 min,Online
+WC-10029,900572417,maya.hayes@students.example.edu,"Hayes, Maya",Econ 2105 - Principles of Macroeconomics,04/20/2026,90 min,Online
+WC-10459,900813210,miles.gaines@students.example.edu,"Gaines, Miles",CHEM-1111,11/24/2026,60,Online
+WC-10271,900630549,cameron.graham@students.example.edu,"Graham, Cameron",chem1111,03/21/2026,60 min,online
+WC-10225,900250929,tiana.harris@students.example.edu,"Harris, Tiana",CSC 1301,02/18/2026,60 min,In Person
+WC-10510,900578995,nia.price@students.example.edu,"Price, Nia",MATH 1113,09/17/2026,90,Tutoring Center
+WC-10547,900716655,cameron.hayes@students.example.edu,"Hayes, Cameron",CSC 1301,08/27/2026,30 min,Online
+WC-10012,  900456645 ,maya.sanders@students.example.edu,"Sanders, Maya",MATH-1111,01/28/2026,60,online
+WC-10215,900154670,jordan.graham@students.example.edu,"Graham, Jordan",MATH 1113,04/23/2026,30,Tutoring Center
+WC-10507,900-57-8995,nia.price@students.example.edu,"Price, Nia",MATH-1113,09/10/2026,60,Tutoring Center
+WC-10653,900913502,jada.graham@students.example.edu,"Graham, Jada",Biol 1107 - Principles of Biology I,11/28/2026,30,Online
+WC-10594,900820550,sasha.patterson@students.example.edu,"Patterson, Sasha",MATH-1113,11/27/2026,60,Online
+WC-10337,900544200,jordan.washington@students.example.edu,"Washington, Jordan",BIOL 1107,04/08/2026,60 min,Tutoring Center
+WC-10338,900544200,jordan.washington@students.example.edu,"Washington, Jordan",BIOL 1107,03/31/2026,30 min,online
+WC-10323,900913502,jada.graham@students.example.edu,"Graham, Jada",Chem 1111 - General Chemistry I,02/11/2026,60 min,In Person
+WC-10572,  900368690 ,darius.mitchell@students.example.edu,"Mitchell, Darius",math1113,11/04/2026,90,In Person
+WC-10171,900488210,quincy.sanders@students.example.edu,"Sanders, Quincy",MATH 1113,03/10/2026,30,Tutoring Center
+WC-10050,900215601,caleb.patterson@students.example.edu,"Patterson, Caleb",Econ 2105 - Principles of Macroeconomics,02/16/2026,60,In Person
+WC-10210,900711478,terrence.tucker@students.example.edu,"Tucker, Terrence",Econ 2105 - Principles of Macroeconomics,05/03/2026,30 min,online
+WC-10453,900-39-0073,destiny.bryant@students.example.edu,"Bryant, Destiny",MATH 1113,11/12/2026,60,In Person
+WC-10244,900762802,nia.sanders@students.example.edu,"Sanders, Nia",BIOL-1107,02/08/2026,30,Online
+WC-10129,  900344129 ,elijah.bryant@students.example.edu,"Bryant, Elijah",BIOL-1107,02/05/2026,45,Online
+WC-10118,900813210,miles.gaines@students.example.edu,"Gaines, Miles",math1111,04/16/2026,30 min,Tutoring Center
+WC-10609,900630549,cameron.graham@students.example.edu,"Graham, Cameron",CHEM-1111,11/24/2026,30 min,online
+WC-10148,900-27-8051,jordan.sanders@students.example.edu,"Sanders, Jordan",Math 1113 - Precalculus,04/20/2026,30,In Person
+WC-10587,900820550,sasha.patterson@students.example.edu,"Patterson, Sasha",Math 1113 - Precalculus,11/20/2026,60,In Person
+WC-10166,900245496,caleb.brooks@students.example.edu,"Brooks, Caleb",BIOL 1107,02/15/2026,30,In Person
+WC-10357,,nia.jenkins@students.example.edu,"Jenkins, Nia",MATH 1111,09/10/2026,45 min,online
+WC-10477,900783522,isaiah.sanders@students.example.edu,"Sanders, Isaiah",BIOL 1107,10/27/2026,60 min,In Person
+WC-10185,900578995,nia.price@students.example.edu,"Price, Nia",Chem 1111 - General Chemistry I,02/05/2026,30,online
+WC-10016,900322284,destiny.simmons@students.example.edu,"Simmons, Destiny",Csc 1301 - Principles of Computer Science I,02/26/2026,60 min,Tutoring Center
+WC-10208,  900711478 ,terrence.tucker@students.example.edu,"Tucker, Terrence",Econ 2105 - Principles of Macroeconomics,04/18/2026,45 min,online
+WC-10287,900738323,terrence.bennett@students.example.edu,"Bennett, Terrence",econ2105,01/30/2026,60,In Person
+WC-10113,900390073,destiny.bryant@students.example.edu,"Bryant, Destiny",Chem 1111 - General Chemistry I,03/12/2026,30 min,Tutoring Center
+WC-10286,900738323,terrence.bennett@students.example.edu,"Bennett, Terrence",ENGL-1101,04/18/2026,30,Tutoring Center
+WC-10380,900572417,maya.hayes@students.example.edu,"Hayes, Maya",CHEM 1111,11/30/2026,30 min,In Person
+WC-10582,900820550,sasha.patterson@students.example.edu,"Patterson, Sasha",chem1111,11/11/2026,60 min,Online
+WC-10584,900820550,sasha.patterson@students.example.edu,"Patterson, Sasha",CHEM-1111,11/28/2026,30,online
+WC-10195,,maya.simmons@students.example.edu,"Simmons, Maya",csc1301,04/13/2026,30,Tutoring Center
+WC-10457,900813210,miles.gaines@students.example.edu,"Gaines, Miles",CHEM 1111,09/09/2026,30,Tutoring Center
+WC-10629,900543224,isaiah.wallace@students.example.edu,"Wallace, Isaiah",Chem 1111 - General Chemistry I,09/30/2026,60 min,online
+WC-10626,900543224,isaiah.wallace@students.example.edu,"Wallace, Isaiah",CHEM 1111,11/05/2026,30,Online
+WC-10553,900824987,darius.hayes@students.example.edu,"Hayes, Darius",CSC 1301,09/20/2026,30 min,In Person
+WC-10407,900782001,layla.gaines@students.example.edu,"Gaines, Layla",CHEM 1111,09/04/2026,45 min,Tutoring Center
+WC-10248,900820550,sasha.patterson@students.example.edu,"Patterson, Sasha",Econ 2105 - Principles of Macroeconomics,02/15/2026,90,Online
+WC-10105,900351128,caleb.jenkins@students.example.edu,"Jenkins, Caleb",MATH 1113,03/27/2026,30 min,Tutoring Center
+WC-10115,900-39-0073,destiny.bryant@students.example.edu,"Bryant, Destiny",Chem 1111 - General Chemistry I,04/08/2026,30 min,In Person
+WC-10545,900716655,cameron.hayes@students.example.edu,"Hayes, Cameron",Math 1113 - Precalculus,10/22/2026,60 min,online
+WC-10622,  900738323 ,terrence.bennett@students.example.edu,"Bennett, Terrence",MATH 1113,11/21/2026,30,Tutoring Center
+WC-10406,900782001,layla.gaines@students.example.edu,"Gaines, Layla",CHEM-1111,11/05/2026,60 min,Tutoring Center
+WC-10093,  900773027 ,gabrielle.jenkins@students.example.edu,"Jenkins, Gabrielle",Engl 1101 - English Composition I,03/27/2026,45 min,online
+WC-10174,900-51-3214,kiara.gaines@students.example.edu,"Gaines, Kiara",CHEM 1111,01/30/2026,45 min,Online
+WC-10183,900-57-8995,nia.price@students.example.edu,"Price, Nia",CHEM 1111,01/29/2026,60 min,Tutoring Center
+WC-10326,900913502,jada.graham@students.example.edu,"Graham, Jada",CHEM-1111,02/21/2026,60 min,online
+WC-10517,  900711478 ,terrence.tucker@students.example.edu,"Tucker, Terrence",ECON-2105,12/03/2026,90 min,Online
+WC-10119,,miles.gaines@students.example.edu,"Gaines, Miles",Math 1111 - College Algebra,03/18/2026,30,online
+WC-10147,900278051,jordan.sanders@students.example.edu,"Sanders, Jordan",math1113,02/20/2026,30 min,Tutoring Center
+WC-10052,900215601,caleb.patterson@students.example.edu,"Patterson, Caleb",ECON-2105,02/23/2026,60 min,In Person
+WC-10158,900918533,caleb.dixon@students.example.edu,"Dixon, Caleb",BIOL 1107,01/25/2026,30 min,Online
+WC-10533,  900292891 ,jada.porter@students.example.edu,"Porter, Jada",Math 1113 - Precalculus,08/27/2026,45,Tutoring Center
+WC-10470,900344129,elijah.bryant@students.example.edu,"Bryant, Elijah",MATH-1113,12/02/2026,30 min,Online
+WC-10583,900820550,sasha.patterson@students.example.edu,"Patterson, Sasha",CHEM-1111,08/28/2026,30 min,online
+WC-10403,900215601,caleb.patterson@students.example.edu,"Patterson, Caleb",econ2105,11/11/2026,30 min,Tutoring Center
+WC-10356,900322284,destiny.simmons@students.example.edu,"Simmons, Destiny",Csc 1301 - Principles of Computer Science I,11/04/2026,60 min,online
+WC-10136,900344129,elijah.bryant@students.example.edu,"Bryant, Elijah",Math 1111 - College Algebra,03/23/2026,45 min,online
+WC-10111,900390073,destiny.bryant@students.example.edu,"Bryant, Destiny",CHEM-1111,04/16/2026,30 min,Online
+WC-10521,  900711478 ,terrence.tucker@students.example.edu,"Tucker, Terrence",econ2105,10/08/2026,30,In Person
+WC-10059,900599356,caleb.sanders@students.example.edu,"Sanders, Caleb",Math 1111 - College Algebra,03/29/2026,90 min,Online
+WC-10663,900-50-6998,miles.mitchell@students.example.edu,"Mitchell, Miles",Psyc 1101 - Introduction to Psychology,12/05/2026,60 min,Online
+WC-10485,900918533,caleb.dixon@students.example.edu,"Dixon, Caleb",CSC-1301,10/13/2026,30,Online
+WC-10574,900368690,darius.mitchell@students.example.edu,"Mitchell, Darius",MATH 1113,10/29/2026,30,online
+WC-10588,,sasha.patterson@students.example.edu,"Patterson, Sasha",MATH 1113,11/21/2026,60 min,Online
+WC-10267,900630549,cameron.graham@students.example.edu,"Graham, Cameron",chem1111,02/06/2026,45 min,Online
+WC-10260,900791129,xavier.harris@students.example.edu,"Harris, Xavier",BIOL-1107,03/06/2026,60 min,In Person
+WC-10543,900-71-6655,cameron.hayes@students.example.edu,"Hayes, Cameron",math1113,09/05/2026,45,online
+WC-10635,  900906079 ,malik.simmons@students.example.edu,"Simmons, Malik",biol1107,11/23/2026,90,Tutoring Center
+WC-10095,  900773027 ,gabrielle.jenkins@students.example.edu,"Jenkins, Gabrielle",ENGL 1101,04/15/2026,30 min,In Person
+WC-10100,900351128,caleb.jenkins@students.example.edu,"Jenkins, Caleb",csc1301,04/06/2026,30,In Person
+WC-10389,900758974,nia.bryant@students.example.edu,"Bryant, Nia",MATH-1113,09/08/2026,90,In Person
+WC-10607,900630549,cameron.graham@students.example.edu,"Graham, Cameron",Chem 1111 - General Chemistry I,10/07/2026,60,online
+WC-10685,900837040,elijah.dixon@students.example.edu,"Dixon, Elijah",MATH 1111,11/26/2026,60 min,online
+WC-10418,  900782001 ,layla.gaines@students.example.edu,"Gaines, Layla",MATH-1113,10/28/2026,60,Online
+WC-10425,900844055,isaiah.gaines@students.example.edu,"Gaines, Isaiah",csc1301,09/23/2026,30 min,Online
+WC-10549,900-45-5995,aaliyah.dixon@students.example.edu,"Dixon, Aaliyah",MATH 1111,11/16/2026,60 min,Tutoring Center
+WC-10564,900762802,nia.sanders@students.example.edu,"Sanders, Nia",econ2105,12/05/2026,60,online
+WC-10414,900-78-2001,layla.gaines@students.example.edu,"Gaines, Layla",Biol 1107 - Principles of Biology I,10/19/2026,60,Tutoring Center
+WC-10214,900711478,terrence.tucker@students.example.edu,"Tucker, Terrence",BIOL 1107,03/06/2026,90,Tutoring Center
+WC-10610,900630549,cameron.graham@students.example.edu,"Graham, Cameron",math1111,12/04/2026,30,Tutoring Center
+WC-10518,  900711478 ,terrence.tucker@students.example.edu,"Tucker, Terrence",ECON 2105,08/27/2026,60 min,online
+WC-10125,900344129,elijah.bryant@students.example.edu,"Bryant, Elijah",Biol 1107 - Principles of Biology I,02/21/2026,30,Tutoring Center
+WC-10289,900738323,terrence.bennett@students.example.edu,"Bennett, Terrence",econ2105,04/15/2026,60,Online
+WC-10375,900572417,maya.hayes@students.example.edu,"Hayes, Maya",chem1111,11/19/2026,60 min,online
+WC-10658,900913502,jada.graham@students.example.edu,"Graham, Jada",engl1101,09/24/2026,90 min,In Person
+WC-10676,900837040,elijah.dixon@students.example.edu,"Dixon, Elijah",CHEM 1111,10/19/2026,30,Online
+WC-10283,,terrence.bennett@students.example.edu,"Bennett, Terrence",BIOL-1107,04/25/2026,30 min,Online
+WC-10624,900738323,terrence.bennett@students.example.edu,"Bennett, Terrence",MATH 1113,11/04/2026,60 min,Tutoring Center
+WC-10465,900813210,miles.gaines@students.example.edu,"Gaines, Miles",Csc 1301 - Principles of Computer Science I,11/21/2026,30,Online
+WC-10078,  900844055 ,isaiah.gaines@students.example.edu,"Gaines, Isaiah",BIOL 1107,02/03/2026,90 min,Tutoring Center
+WC-10054,900782001,layla.gaines@students.example.edu,"Gaines, Layla",MATH 1111,04/05/2026,60 min,online
+WC-10681,  900837040 ,elijah.dixon@students.example.edu,"Dixon, Elijah",Chem 1111 - General Chemistry I,11/19/2026,90 min,Tutoring Center
+WC-10651,900-91-3502,jada.graham@students.example.edu,"Graham, Jada",BIOL 1107,09/29/2026,60 min,online
+WC-10346,900456645,maya.sanders@students.example.edu,"Sanders, Maya",CHEM-1111,10/12/2026,30,In Person
+WC-10193,900132453,maya.simmons@students.example.edu,"Simmons, Maya",CSC-1301,04/18/2026,60,online
+WC-10383,900199439,imani.tucker@students.example.edu,"Tucker, Imani",CHEM 1111,11/30/2026,30,online
+WC-10142,900278051,jordan.sanders@students.example.edu,"Sanders, Jordan",math1113,01/24/2026,60 min,Online
+WC-10134,900344129,elijah.bryant@students.example.edu,"Bryant, Elijah",MATH 1111,02/12/2026,60 min,Online
+WC-10525,900711478,terrence.tucker@students.example.edu,"Tucker, Terrence",PSYC 1101,12/02/2026,45 min,Tutoring Center
+WC-10691,900364515,layla.simmons@students.example.edu,"Simmons, Layla",MATH 1111,10/02/2026,,Online
+WC-10399,900-21-5601,caleb.patterson@students.example.edu,"Patterson, Caleb",math1111,10/05/2026,60,In Person
+WC-10237,900824987,darius.hayes@students.example.edu,"Hayes, Darius",CHEM 1111,04/15/2026,30 min,Tutoring Center
+WC-10606,  900630549 ,cameron.graham@students.example.edu,"Graham, Cameron",CHEM-1111,11/07/2026,90 min,Tutoring Center
+WC-10619,900738323,terrence.bennett@students.example.edu,"Bennett, Terrence",math1111,10/13/2026,45 min,online
+WC-10187,900578995,nia.price@students.example.edu,"Price, Nia",chem1111,02/25/2026,45,online
+WC-10179,900578995,nia.price@students.example.edu,"Price, Nia",Math 1111 - College Algebra,04/21/2026,90,In Person
+WC-10032,,maya.hayes@students.example.edu,"Hayes, Maya",ENGL 1101,02/03/2026,30 min,Online
+WC-10654,900913502,jada.graham@students.example.edu,"Graham, Jada",BIOL-1107,09/15/2026,30 min,Tutoring Center
+WC-10464,900813210,miles.gaines@students.example.edu,"Gaines, Miles",csc1301,11/05/2026,45 min,Tutoring Center
+WC-10511,900578995,nia.price@students.example.edu,"Price, Nia",math1113,10/06/2026,45,In Person
+WC-10305,900835727,quincy.tucker@students.example.edu,"Tucker, Quincy",CHEM 1111,02/12/2026,60 min,Tutoring Center
+WC-10127,900344129,elijah.bryant@students.example.edu,"Bryant, Elijah",BIOL 1107,04/26/2026,60 min,online
+WC-10682,900837040,elijah.dixon@students.example.edu,"Dixon, Elijah",chem1111,11/04/2026,30,In Person
+WC-10091,900773027,gabrielle.jenkins@students.example.edu,"Jenkins, Gabrielle",ENGL 1101,05/01/2026,60 min,In Person
+WC-10282,900-73-8323,terrence.bennett@students.example.edu,"Bennett, Terrence",CSC 1301,03/25/2026,60 min,online
+WC-10371,900572417,maya.hayes@students.example.edu,"Hayes, Maya",Econ 2105 - Principles of Macroeconomics,11/27/2026,30,In Person
+WC-10007,900456645,maya.sanders@students.example.edu,"Sanders, Maya",chem1111,04/18/2026,30 min,Online
+WC-10231,900455995,aaliyah.dixon@students.example.edu,"Dixon, Aaliyah",ENGL 1101,04/26/2026,90,Tutoring Center
+WC-10218,900292891,jada.porter@students.example.edu,"Porter, Jada",chem1111,04/14/2026,30 min,Tutoring Center
+WC-10411,900782001,layla.gaines@students.example.edu,"Gaines, Layla",BIOL 1107,10/28/2026,30,In Person
+WC-10159,,caleb.dixon@students.example.edu,"Dixon, Caleb",BIOL 1107,04/30/2026,45,Tutoring Center
+WC-10639,900906079,malik.simmons@students.example.edu,"Simmons, Malik",CHEM-1111,11/01/2026,60,Online
+WC-10076,900-84-4055,isaiah.gaines@students.example.edu,"Gaines, Isaiah",biol1107,03/03/2026,30,Online
+WC-10598,900791129,xavier.harris@students.example.edu,"Harris, Xavier",MATH 1111,10/11/2026,30 min,Tutoring Center
+WC-10688,900000001,unknown.person@students.example.edu,"Person, Unknown",MATH 1111,09/15/2026,60,Online
+WC-10362,900662250,nia.jenkins@students.example.edu,"Jenkins, Nia",csc1301,09/10/2026,30,In Person
+WC-10378,900-57-2417,maya.hayes@students.example.edu,"Hayes, Maya",CHEM-1111,12/06/2026,30 min,Online
+WC-10192,  900132453 ,maya.simmons@students.example.edu,"Simmons, Maya",Csc 1301 - Principles of Computer Science I,03/20/2026,90,In Person
+WC-10332,,miles.mitchell@students.example.edu,"Mitchell, Miles",math1111,04/22/2026,45 min,In Person
+WC-10600,900791129,xavier.harris@students.example.edu,"Harris, Xavier",ENGL-1101,11/07/2026,90,Tutoring Center
+WC-10361,900662250,nia.jenkins@students.example.edu,"Jenkins, Nia",MATH-1111,11/28/2026,45,Online
+WC-10589,  900820550 ,sasha.patterson@students.example.edu,"Patterson, Sasha",MATH 1113,12/03/2026,30 min,Tutoring Center
+WC-10022,900662250,nia.jenkins@students.example.edu,"Jenkins, Nia",ENGL 1101,02/25/2026,30 min,Online
+WC-10209,900711478,terrence.tucker@students.example.edu,"Tucker, Terrence",ECON 2105,02/02/2026,60 min,Tutoring Center
+WC-10261,900-79-1129,xavier.harris@students.example.edu,"Harris, Xavier",BIOL 1107,04/13/2026,45,In Person
+WC-10253,  900791129 ,xavier.harris@students.example.edu,"Harris, Xavier",Math 1111 - College Algebra,03/18/2026,60 min,online
+WC-10146,  900278051 ,jordan.sanders@students.example.edu,"Sanders, Jordan",MATH 1113,02/06/2026,30,Tutoring Center
+WC-10038,  900215601 ,caleb.patterson@students.example.edu,"Patterson, Caleb",BIOL 1107,01/31/2026,60,In Person
+WC-10500,900507315,imani.hughes@students.example.edu,"Hughes, Imani",Chem 1111 - General Chemistry I,10/17/2026,30,Online
+WC-10284,900738323,terrence.bennett@students.example.edu,"Bennett, Terrence",BIOL 1107,04/20/2026,45 min,Online
+WC-10689,900364515,layla.simmons@students.example.edu,"Simmons, Layla",HIST 9999,09/18/2026,60,Online
+WC-10538,  900118394 ,malik.hughes@students.example.edu,"Hughes, Malik",MATH 1113,09/24/2026,60 min,In Person
+WC-10671,900544200,jordan.washington@students.example.edu,"Washington, Jordan",Math 1111 - College Algebra,11/14/2026,45 min,In Person
+WC-10690,900364515,layla.simmons@students.example.edu,"Simmons, Layla",MATH 1111,07/04/2026,60,Online
+WC-10509,900-57-8995,nia.price@students.example.edu,"Price, Nia",MATH-1113,10/18/2026,30 min,In Person
+WC-10593,,sasha.patterson@students.example.edu,"Patterson, Sasha",math1113,10/29/2026,60 min,online
+WC-10612,900236291,kiara.mitchell@students.example.edu,"Mitchell, Kiara",ECON 2105,10/28/2026,90 min,In Person
+WC-10026,,maya.hayes@students.example.edu,"Hayes, Maya",Econ 2105 - Principles of Macroeconomics,01/26/2026,90 min,In Person
+WC-10447,900995803,cameron.porter@students.example.edu,"Porter, Cameron",CHEM 1111,11/16/2026,45 min,Tutoring Center
+WC-10075,,isaiah.gaines@students.example.edu,"Gaines, Isaiah",BIOL 1107,04/18/2026,60,online
+WC-10234,900824987,darius.hayes@students.example.edu,"Hayes, Darius",CHEM 1111,04/25/2026,90,Online
+WC-10083,900-84-4055,isaiah.gaines@students.example.edu,"Gaines, Isaiah",psyc1101,03/13/2026,30,online
+WC-10176,  900513214 ,kiara.gaines@students.example.edu,"Gaines, Kiara",chem1111,02/02/2026,45 min,In Person
+WC-10149,900278051,jordan.sanders@students.example.edu,"Sanders, Jordan",econ2105,05/02/2026,30,Online
+WC-10534,,malik.hughes@students.example.edu,"Hughes, Malik",math1113,09/12/2026,60 min,online
+WC-10269,900-63-0549,cameron.graham@students.example.edu,"Graham, Cameron",CHEM 1111,04/21/2026,30 min,Online
+WC-10131,900344129,elijah.bryant@students.example.edu,"Bryant, Elijah",biol1107,03/02/2026,90 min,Tutoring Center
+WC-10045,900215601,caleb.patterson@students.example.edu,"Patterson, Caleb",biol1107,02/07/2026,30 min,online
+WC-10482,900176869,sasha.tucker@students.example.edu,"Tucker, Sasha",MATH-1113,10/03/2026,45,online
+WC-10325,900913502,jada.graham@students.example.edu,"Graham, Jada",Chem 1111 - General Chemistry I,03/14/2026,45 min,Tutoring Center
+WC-10039,900215601,caleb.patterson@students.example.edu,"Patterson, Caleb",BIOL 1107,03/04/2026,30,In Person
+WC-10235,900824987,darius.hayes@students.example.edu,"Hayes, Darius",Chem 1111 - General Chemistry I,02/22/2026,90 min,In Person
+WC-10263,900791129,xavier.harris@students.example.edu,"Harris, Xavier",BIOL-1107,02/20/2026,30 min,In Person
+WC-10569,900368690,darius.mitchell@students.example.edu,"Mitchell, Darius",MATH 1113,09/12/2026,30,online
+WC-10376,  900572417 ,maya.hayes@students.example.edu,"Hayes, Maya",CHEM 1111,09/04/2026,60 min,Online
+WC-10661,900506998,miles.mitchell@students.example.edu,"Mitchell, Miles",CHEM 1111,11/25/2026,90,Online
+WC-10410,900782001,layla.gaines@students.example.edu,"Gaines, Layla",BIOL 1107,09/07/2026,45,Tutoring Center
+WC-10398,900758974,nia.bryant@students.example.edu,"Bryant, Nia",ENGL 1101,11/06/2026,30 min,online
+WC-10307,900-52-6105,malik.hayes@students.example.edu,"Hayes, Malik",CHEM-1111,03/21/2026,90 min,Online
+WC-10184,900578995,nia.price@students.example.edu,"Price, Nia",chem1111,04/14/2026,45 min,In Person
+WC-10408,900782001,layla.gaines@students.example.edu,"Gaines, Layla",Chem 1111 - General Chemistry I,09/03/2026,60,Tutoring Center
+WC-10451,900390073,destiny.bryant@students.example.edu,"Bryant, Destiny",CHEM 1111,10/20/2026,30 min,Online
+WC-10318,900913502,jada.graham@students.example.edu,"Graham, Jada",CSC-1301,03/30/2026,90 min,In Person
+WC-10496,900-48-8210,quincy.sanders@students.example.edu,"Sanders, Quincy",BIOL-1107,09/09/2026,90,online
+WC-10175,900513214,kiara.gaines@students.example.edu,"Gaines, Kiara",CHEM 1111,04/27/2026,30 min,In Person
+WC-10053,900215601,caleb.patterson@students.example.edu,"Patterson, Caleb",ECON 2105,04/08/2026,30,Online
+WC-10585,900-82-0550,sasha.patterson@students.example.edu,"Patterson, Sasha",chem1111,10/09/2026,30 min,In Person
+WC-10221,900-25-0929,tiana.harris@students.example.edu,"Harris, Tiana",CHEM 1111,01/31/2026,60 min,Online
+WC-10455,  900551954 ,aaliyah.ellis@students.example.edu,"Ellis, Aaliyah",CHEM-1111,10/13/2026,30,Tutoring Center
+WC-10290,900738323,terrence.bennett@students.example.edu,"Bennett, Terrence",ECON-2105,03/04/2026,90,Tutoring Center
+WC-10443,900773027,gabrielle.jenkins@students.example.edu,"Jenkins, Gabrielle",CHEM 1111,10/17/2026,90 min,In Person
+WC-10530,900711478,terrence.tucker@students.example.edu,"Tucker, Terrence",CSC 1301,11/23/2026,45,Online
+WC-10033,900572417,maya.hayes@students.example.edu,"Hayes, Maya",BIOL-1107,03/21/2026,60,Tutoring Center
+WC-10042,900215601,caleb.patterson@students.example.edu,"Patterson, Caleb",BIOL 1107,03/20/2026,60,Tutoring Center
+WC-10109,  900351128 ,caleb.jenkins@students.example.edu,"Jenkins, Caleb",MATH 1113,04/07/2026,30 min,online
+WC-10252,900791129,xavier.harris@students.example.edu,"Harris, Xavier",math1111,04/15/2026,30,In Person
+WC-10265,900630549,cameron.graham@students.example.edu,"Graham, Cameron",MATH 1113,01/31/2026,90 min,online
+WC-10415,900782001,layla.gaines@students.example.edu,"Gaines, Layla",BIOL 1107,09/27/2026,60 min,In Person
+WC-10058,  900782001 ,layla.gaines@students.example.edu,"Gaines, Layla",ENGL-1101,02/16/2026,90,online
+WC-10393,900758974,nia.bryant@students.example.edu,"Bryant, Nia",ENGL-1101,11/24/2026,60,Tutoring Center
+WC-10027,900-57-2417,maya.hayes@students.example.edu,"Hayes, Maya",ECON-2105,04/21/2026,30 min,In Person
+WC-10630,900543224,isaiah.wallace@students.example.edu,"Wallace, Isaiah",Chem 1111 - General Chemistry I,11/02/2026,30 min,Tutoring Center
+WC-10492,900488210,quincy.sanders@students.example.edu,"Sanders, Quincy",MATH 1111,12/05/2026,60 min,In Person
+WC-10030,900572417,maya.hayes@students.example.edu,"Hayes, Maya",Econ 2105 - Principles of Macroeconomics,02/17/2026,30,In Person
+WC-10473,900278051,jordan.sanders@students.example.edu,"Sanders, Jordan",CSC-1301,09/09/2026,30 min,In Person
+WC-10150,900783522,isaiah.sanders@students.example.edu,"Sanders, Isaiah",ECON-2105,02/16/2026,30 min,Online
+WC-10340,900544200,jordan.washington@students.example.edu,"Washington, Jordan",Biol 1107 - Principles of Biology I,01/24/2026,45 min,Online
+WC-10238,900824987,darius.hayes@students.example.edu,"Hayes, Darius",ECON 2105,02/26/2026,45,Online
+WC-10306,900835727,quincy.tucker@students.example.edu,"Tucker, Quincy",chem1111,04/18/2026,30 min,In Person
+WC-10132,900344129,elijah.bryant@students.example.edu,"Bryant, Elijah",CHEM-1111,03/23/2026,30,In Person
+WC-10094,900773027,gabrielle.jenkins@students.example.edu,"Jenkins, Gabrielle",Engl 1101 - English Composition I,04/17/2026,90,Tutoring Center
+WC-10300,900835727,quincy.tucker@students.example.edu,"Tucker, Quincy",Chem 1111 - General Chemistry I,03/30/2026,30,In Person
+WC-10135,900344129,elijah.bryant@students.example.edu,"Bryant, Elijah",MATH 1111,02/19/2026,60,Tutoring Center
+WC-10529,900711478,terrence.tucker@students.example.edu,"Tucker, Terrence",CSC 1301,10/03/2026,45 min,online
+WC-10350,900-45-6645,maya.sanders@students.example.edu,"Sanders, Maya",MATH 1111,09/20/2026,30 min,Tutoring Center
+WC-10088,900-84-4055,isaiah.gaines@students.example.edu,"Gaines, Isaiah",MATH 1113,03/15/2026,90,In Person
+WC-10640,900-90-6079,malik.simmons@students.example.edu,"Simmons, Malik",CHEM-1111,08/31/2026,60 min,Online
+WC-10644,900906079,malik.simmons@students.example.edu,"Simmons, Malik",ECON-2105,11/12/2026,90 min,In Person
+WC-10068,  900426660 ,elijah.reed@students.example.edu,"Reed, Elijah",MATH 1113,02/28/2026,60 min,online
+WC-10004,900456645,maya.sanders@students.example.edu,"Sanders, Maya",Chem 1111 - General Chemistry I,04/22/2026,45,Tutoring Center
+WC-10452,900390073,destiny.bryant@students.example.edu,"Bryant, Destiny",chem1111,11/21/2026,90,online
+WC-10488,900245496,caleb.brooks@students.example.edu,"Brooks, Caleb",MATH 1113,08/29/2026,45,online
+WC-10031,900572417,maya.hayes@students.example.edu,"Hayes, Maya",ENGL 1101,03/23/2026,60,online
+WC-10489,900245496,caleb.brooks@students.example.edu,"Brooks, Caleb",math1113,11/11/2026,90,online
+WC-10003,900456645,maya.sanders@students.example.edu,"Sanders, Maya",CHEM 1111,02/07/2026,90,Online
+WC-10365,900662250,nia.jenkins@students.example.edu,"Jenkins, Nia",BIOL 1107,10/01/2026,45,In Person
+WC-10523,900711478,terrence.tucker@students.example.edu,"Tucker, Terrence",Psyc 1101 - Introduction to Psychology,11/25/2026,60,online
+WC-10645,900835727,quincy.tucker@students.example.edu,"Tucker, Quincy",MATH 1111,10/23/2026,45,Online
+WC-10211,  900711478 ,terrence.tucker@students.example.edu,"Tucker, Terrence",ECON 2105,02/19/2026,30 min,online
+WC-10381,900572417,maya.hayes@students.example.edu,"Hayes, Maya",CHEM 1111,10/04/2026,60 min,Tutoring Center
+WC-10017,900322284,destiny.simmons@students.example.edu,"Simmons, Destiny",MATH 1113,03/11/2026,60 min,online
+WC-10445,900773027,gabrielle.jenkins@students.example.edu,"Jenkins, Gabrielle",PSYC 1101,09/09/2026,45 min,online
+WC-10213,900711478,terrence.tucker@students.example.edu,"Tucker, Terrence",biol1107,03/05/2026,30 min,Tutoring Center
+WC-10123,900813210,miles.gaines@students.example.edu,"Gaines, Miles",CHEM 1111,04/30/2026,60 min,Tutoring Center
+WC-10266,  900630549 ,cameron.graham@students.example.edu,"Graham, Cameron",math1113,02/07/2026,60,In Person
+WC-10596,900791129,xavier.harris@students.example.edu,"Harris, Xavier",Math 1111 - College Algebra,09/07/2026,30,online
+WC-10249,,sasha.patterson@students.example.edu,"Patterson, Sasha",ECON 2105,03/09/2026,45 min,Online
+WC-10097,900351128,caleb.jenkins@students.example.edu,"Jenkins, Caleb",csc1301,02/06/2026,30 min,Online
+WC-10468,900344129,elijah.bryant@students.example.edu,"Bryant, Elijah",math1113,10/09/2026,45 min,Online
+WC-10144,900278051,jordan.sanders@students.example.edu,"Sanders, Jordan",MATH 1113,03/10/2026,30,Tutoring Center
+WC-10140,900344129,elijah.bryant@students.example.edu,"Bryant, Elijah",Math 1111 - College Algebra,04/18/2026,30 min,Tutoring Center
+WC-10021,  900662250 ,nia.jenkins@students.example.edu,"Jenkins, Nia",engl1101,03/06/2026,30 min,Online
