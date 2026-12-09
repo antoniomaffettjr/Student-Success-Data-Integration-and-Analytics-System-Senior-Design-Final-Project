@@ -35,22 +35,22 @@ Last run: `19 passed` (Dec 3, 2026, GitHub Codespaces, Python 3.14, pytest 9.2).
 
 ## Manual UI tests
 
-Fill in the **Actual** and **Status** columns while recording or rehearsing the demo.
+All manual tests were run in GitHub Codespaces on Dec 9, 2026 and appear in the recorded demonstration.
 
 | ID | Page | Steps | Expected | Actual | Status |
 |---|---|---|---|---|---|
 | M01 | Dashboard | Open app, Term = Fall 2026 | Metrics 80 / 51 / 50 / 33; 4 charts display | Metrics and charts displayed correctly (Dec 3) | Pass |
-| M02 | Dashboard | Term = Fall 2026, scroll to grade chart | Info message: no final grades posted | | |
-| M03 | Reports | Each of reports 1–5 with Spring 2026 | Table + chart display; "Show the SQL" works | | |
-| M04 | Reports | Report 1, Subject = MATH | Only MATH courses shown | | |
-| M05 | Reports | Download CSV on any report | CSV file downloads with same rows | | |
-| M06 | Card Scan | View summary, card `F7E55B62` | Green success; Kiara Bennett's metrics and courses | | |
-| M07 | Card Scan | Check in `F7E55B62` to a workshop she did not attend, twice | 1st: success. 2nd: warning "already checked in" | | |
-| M08 | Card Scan | `ZZZ` | Red error: invalid card format | | |
-| M09 | Card Scan | `00000000` | Red error: not recognized | | |
-| M10 | Card Scan | `530DE5FC` | Red error: card marked LOST | | |
-| M11 | Card Scan | Submit with empty box | Red error: please enter a card ID | | |
-| M12 | Data Quality | Show REJECTED, Source = All | 14 rejected rows, each with a reason | | |
+| M02 | Dashboard | Term = Fall 2026, scroll to grade chart | Info message: no final grades posted | Info message shown: final grades not posted (Dec 9, recorded demo) | Pass |
+| M03 | Reports | Each of reports 1–5 with Spring 2026 | Table + chart display; "Show the SQL" works | All 5 reports displayed table and chart; SQL panel opened (Dec 9, recorded demo) | Pass |
+| M04 | Reports | Report 1, Subject = MATH | Only MATH courses shown | Only MATH courses listed (Dec 9, recorded demo) | Pass |
+| M05 | Reports | Download CSV on any report | CSV file downloads with same rows | CSV downloaded and opened; rows match the on-screen table (Dec 9) | Pass |
+| M06 | Card Scan | View summary, card `F7E55B62` | Green success; Kiara Bennett's metrics and courses | Accepted; Kiara Bennett's metrics and courses shown (3 workshops) (Dec 9, recorded demo) | Pass |
+| M07 | Card Scan | Check in `F7E55B62` to a workshop she did not attend, twice | 1st: success. 2nd: warning "already checked in" | 1st: checked in. 2nd: "already checked in" warning; summary then showed 4 workshops (Dec 9, recorded demo) | Pass |
+| M08 | Card Scan | `ZZZ` | Red error: invalid card format | Invalid card format error (Dec 9, recorded demo) | Pass |
+| M09 | Card Scan | `00000000` | Red error: not recognized | Not recognized error (Dec 9, recorded demo) | Pass |
+| M10 | Card Scan | `530DE5FC` | Red error: card marked LOST | Marked LOST error (Dec 9, recorded demo) | Pass |
+| M11 | Card Scan | Submit with empty box | Red error: please enter a card ID | Please scan or enter a card ID (Dec 9, recorded demo) | Pass |
+| M12 | Data Quality | Show REJECTED, Source = All | 14 rejected rows, each with a reason | 14 rejected rows listed with reasons (Dec 9, recorded demo) | Pass |
 
 After testing check-ins and lost cards, run `python scripts/init_db.py` to reset the database.
 
@@ -62,3 +62,4 @@ After testing check-ins and lost cards, run `python scripts/init_db.py` to reset
 | D2 | Reviewing report 5 query before release | W (withdrawal) grades have no points but were counted in the denominator, so improved/same/declined did not total 100% | Exclude W from graded count and averages; report withdrawals in their own column | T12 |
 | D3 | Manual UI test (M01) | Dashboard metrics were cut off ("51 stu…") and showed green ↑ arrows that implied an increase; course labels on the chart were rotated and unreadable | Metrics show the number only, with the percentage as a caption; horizontal bars for courses; readable column titles | M01 re-test |
 | D4 | Setup in Codespaces | `pip install -r requirements.txt` failed: files were unzipped into a subfolder | Moved files to the repository root; README documents the correct layout | Install and tests succeeded |
+| D5 | Setup in a new Codespace | `streamlit: command not found` after install (pip installed to the user folder, not on PATH) | Run the app with `python -m streamlit run streamlit_app.py` | App started successfully |
